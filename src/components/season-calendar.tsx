@@ -1,0 +1,116 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import villagers from "@/data/villagers.json";
+import calendar from "@/data/calendar.json";
+import { sampleBroadcast } from "@/data/broadcast";
+import TodayBroadcast from "@/components/today-broadcast";
+
+type Season = Exclude<keyof typeof calendar, "wiki">;
+type Entries = Record<string, string>;
+type Event = { label: string; shortLabel: string; kind: "birthday" | "festival" | "cart" | "seasonal"; note?: string; resident?: string };
+const seasons: Season[] = ["spring", "summer", "fall", "winter"];
+const weekdays = ["월", "화", "수", "목", "금", "토", "일"];
+const weeklyEvents: { weekdays: number[]; event: Event }[] = [
+  { weekdays: [4, 6], event: { label: "여행 카트", shortLabel: "여행 카트", kind: "cart", note: "신더샙 숲 · 오전 6시–오후 8시" } },
+];
+
+function wikiFor(event: Event): string {
+  if (event.kind === "birthday") return `https://ko.stardewvalleywiki.com/${encodeURIComponent(event.resident ?? "")}`;
+  return (calendar.wiki as Entries)[event.label.replace(/ (시작|종료)$/, "")];
+}
+
+// Every view uses this mapping, including the fallback for missing images.
+function iconFor(event: Event): { src?: string; fallback: string } {
+  if (event.kind === "birthday") {
+    const name = (villagers as Entries)[event.resident ?? ""];
+    return { src: name ? `/images/villagers/${name}_Icon.png` : undefined, fallback: "✦" };
+  }
+  if (event.kind === "cart") return { src: "/images/events/Traveling_Cart_Icon.png", fallback: "▣" };
+  if (event.label.includes("새먼베리")) return { src: "/images/events/Salmonberry.png", fallback: "●" };
+  if (event.label.includes("블랙베리")) return { src: "/images/events/Blackberry.png", fallback: "●" };
+  if (event.kind === "festival") {
+    const file = ["송어 시합", "오징어 축제"].includes(event.label) ? "Hook_Icon.png" : ["사막 축제", "야시장"].includes(event.label) ? "Iridium_Quality.png" : "Calendar_Flag_Anim.gif";
+    return { src: `/images/events/${file}`, fallback: "✿" };
+  }
+  return { fallback: "●" };
+}
+
+function EventIcon({ event, size = 24 }: { event: Event; size?: number }) {
+  const { src, fallback } = iconFor(event);
+  const [failedSrc, setFailedSrc] = useState<string>();
+  return src && failedSrc !== src ? <Image className="pixel-icon" src={src} alt="" width={size} height={size} style={{ width: size, height: size }} unoptimized onError={() => setFailedSrc(src)} /> : <span className="icon-fallback" aria-hidden="true">{fallback}</span>;
+}
+
+function eventsFor(season: Season, day: number): Event[] {
+  const data = calendar[season], key = String(day);
+  const birthday = (data.birthdays as Entries)[key], festival = (data.festivals as Entries)[key], seasonal = (data.seasonal as Entries)[key];
+  const events: Event[] = [];
+  if (birthday) events.push({ label: `${birthday}의 생일`, shortLabel: birthday, kind: "birthday", resident: birthday });
+  if (festival) {
+    const cartNote = festival === "사막 축제" ? "축제 기간 여행 카트: 사막 · 오후 12시–오전 2시" : festival === "야시장" ? "야시장 여행 카트: 해변 · 오후 5시–오전 2시" : undefined;
+    events.push({ label: festival, shortLabel: festival, kind: "festival", note: [(data.conditional.festival as Entries)[festival], cartNote].filter(Boolean).join(" · ") || undefined });
+  }
+  weeklyEvents.filter(({ weekdays }) => weekdays.includes((day - 1) % 7)).forEach(({ event }) => events.push(event));
+  if (seasonal) events.push({ label: seasonal, shortLabel: seasonal, kind: "seasonal", note: (data.conditional.seasonal as Entries)[seasonal] });
+  return events;
+}
+
+type Period = { start: number; end: number; event: Event };
+function periodsFor(season: Season): Period[] {
+  const periods: Period[] = [];
+  for (const kind of ["festival", "seasonal"] as const) {
+    for (let day = 1; day <= 28; day++) {
+      const event = eventsFor(season, day).find((item) => item.kind === kind);
+      if (!event) continue;
+      const name = event.label.replace(/ (시작|종료)$/, "");
+      let end = day;
+      while (end < 28 && eventsFor(season, end + 1).some((item) => item.kind === kind && item.label.replace(/ (시작|종료)$/, "") === name)) end++;
+      if (end > day) periods.push({ start: day, end, event: { ...event, label: name, shortLabel: name } });
+      day = end;
+    }
+  }
+  return periods;
+}
+
+export default function SeasonCalendar() {
+  const [selection, setSelection] = useState<{ season: Season; day: number }>({ season: "spring", day: 13 });
+  const { season, day: selectedDay } = selection;
+  const data = calendar[season];
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("stardew-calendar-selection");
+      const value = saved ? JSON.parse(saved) as { season?: Season; day?: number } : {};
+      if (value.season && seasons.includes(value.season) && value.day && value.day >= 1 && value.day <= 28) queueMicrotask(() => setSelection({ season: value.season as Season, day: value.day as number }));
+    } catch {}
+  }, []);
+  useEffect(() => { localStorage.setItem("stardew-calendar-selection", JSON.stringify(selection)); }, [selection]);
+  const selectedEvents = eventsFor(season, selectedDay);
+  const periods = periodsFor(season);
+  return <main className={`app-shell season-${data.color}`}>
+    <header className="hero"><div className="brand-mark">🌿</div><h1>농장 달력</h1><span className="year-pill">반복 일정</span></header>
+    <TodayBroadcast data={sampleBroadcast} />
+    <section className="season-tabs" aria-label="계절 선택">{seasons.map((key) => <button key={key} className={key === season ? "active" : ""} onClick={() => setSelection({ season: key, day: selectedDay })}>{calendar[key].label}</button>)}</section>
+    <section className="calendar-card" aria-label={`${data.label} 달력`}>
+      <div className="weekday-row">{weekdays.map((day, index) => <span className="weekday" key={day}><span className="weekday-icons">{weeklyEvents.filter(({ weekdays }) => weekdays.includes(index)).map(({ event }) => <span key={event.label} title={event.label}><EventIcon event={event} size={20} /></span>)}</span>{day}</span>)}</div>
+      <div className="calendar-weeks">{Array.from({ length: 4 }, (_, week) => {
+        const start = week * 7 + 1, end = start + 6;
+        const weekPeriods = periods.filter((period) => period.start <= end && period.end >= start);
+        return <div className="calendar-week" key={week} style={{ gridTemplateRows: `minmax(64px, auto)${weekPeriods.length ? ` repeat(${weekPeriods.length}, auto)` : ""}` }}>
+          {Array.from({ length: 7 }, (_, index) => {
+            const day = start + index, events = eventsFor(season, day);
+            const visible = events.filter((event) => event.kind !== "cart" && !periods.some((period) => period.start <= day && period.end >= day && period.event.kind === event.kind));
+            return <button key={day} className={`day-cell ${day === selectedDay ? "selected" : ""} ${events.some((event) => event.kind === "festival") ? "festival-day" : ""}`} style={{ gridColumn: index + 1, gridRow: "1 / -1" }} onClick={() => setSelection({ season, day })} aria-pressed={day === selectedDay} aria-label={`${data.label} ${day}일${events.length ? `, ${events.map((event) => event.label).join(", ")}` : ""}`}>
+              <span className="day-number">{day}</span><span className="day-events">{visible.map((event) => <span className="day-event" key={`${event.kind}-${event.label}`}><EventIcon event={event} size={24} /><span>{event.shortLabel}</span></span>)}</span>
+            </button>;
+          })}
+          {weekPeriods.map((period, index) => <div key={`${period.start}-${period.event.label}`} className={`period-bar ${period.event.kind} ${period.start < start ? "continues-before" : ""} ${period.end > end ? "continues-after" : ""}`} style={{ gridRow: index + 2, gridColumn: `${Math.max(period.start, start) - start + 1} / ${Math.min(period.end, end) - start + 2}` }}><EventIcon event={period.event} size={16} /><span>{period.event.shortLabel}</span></div>)}
+        </div>;
+      })}</div>
+    </section>
+    <section className="schedule-card" aria-live="polite"><div className="schedule-top"><div><h2>{data.label} {selectedDay}일 <span>· {weekdays[(selectedDay - 1) % 7]}요일</span></h2></div></div>
+      {selectedEvents.length ? <div className="event-list">{selectedEvents.map((event) => <a className={`event-row ${event.kind}`} href={wikiFor(event)} target="_blank" rel="noopener noreferrer" key={`${event.kind}-${event.label}`}><span className="event-icon"><EventIcon event={event} size={30} /></span><div><strong>{event.label}</strong>{event.note && <p>{event.note}</p>}</div></a>)}</div> : <div className="quiet-day"><p>예정된 일정 없음</p></div>}
+    </section>
+  </main>;
+}

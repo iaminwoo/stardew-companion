@@ -1,0 +1,25 @@
+{
+  "spring": { "label": "봄", "color": "spring", "birthdays": { "4": "켄트", "7": "루이스", "10": "빈센트", "14": "헤일리", "18": "팸", "20": "셰인", "26": "피에르", "27": "에밀리" }, "festivals": { "13": "달걀 축제", "15": "사막 축제", "16": "사막 축제", "17": "사막 축제", "24": "봄꽃 무도회" }, "seasonal": { "15": "새먼베리철 시작", "16": "새먼베리철", "17": "새먼베리철", "18": "새먼베리철 종료" }, "conditional": { "festival": { "사막 축제": "버스 수리 후 참여 가능" }, "seasonal": {} } },
+  "summer": { "label": "여름", "color": "summer", "birthdays": { "4": "재스", "8": "거스", "10": "마루", "13": "알렉스", "17": "샘", "19": "드미트리우스", "22": "드워프", "24": "윌리", "26": "레오" }, "festivals": { "11": "루아우", "20": "송어 시합", "21": "송어 시합", "28": "달빛 해파리들의 춤" }, "seasonal": { "3": "1년 차: 지진 발생", "12": "해변 추가 채집물", "13": "해변 추가 채집물", "14": "해변 추가 채집물" }, "conditional": { "festival": {}, "seasonal": { "1년 차: 지진 발생": "1년 차에만" } } },
+  "fall": { "label": "가을", "color": "fall", "birthdays": { "2": "페니", "5": "엘리엇", "11": "조디", "13": "애비게일", "15": "샌디", "18": "마니", "21": "로빈", "24": "조지" }, "festivals": { "16": "스타듀 밸리 품평회", "27": "영령의 전야제" }, "seasonal": { "8": "블랙베리철 시작", "9": "블랙베리철", "10": "블랙베리철", "11": "블랙베리철 종료" }, "conditional": { "festival": {}, "seasonal": {} } },
+  "winter": { "label": "겨울", "color": "winter", "birthdays": { "1": "크로버스", "3": "라이너스", "7": "캐롤라인", "10": "세바스찬", "14": "하비", "17": "마법사", "20": "에블린", "23": "레아", "26": "클린트" }, "festivals": { "8": "얼음 축제", "12": "오징어 축제", "13": "오징어 축제", "15": "야시장", "16": "야시장", "17": "야시장", "25": "겨울 별의 만찬" }, "seasonal": {}, "conditional": { "festival": {}, "seasonal": {} } },
+  "wiki": {
+    "달걀 축제": "https://ko.stardewvalleywiki.com/달걀_축제",
+    "사막 축제": "https://ko.stardewvalleywiki.com/사막_축제",
+    "봄꽃 무도회": "https://ko.stardewvalleywiki.com/봄꽃_무도회",
+    "루아우": "https://ko.stardewvalleywiki.com/루아우",
+    "송어 시합": "https://ko.stardewvalleywiki.com/송어_시합",
+    "달빛 해파리들의 춤": "https://ko.stardewvalleywiki.com/달빛_해파리들의_춤",
+    "스타듀 밸리 품평회": "https://ko.stardewvalleywiki.com/스타듀_밸리_품평회",
+    "영령의 전야제": "https://ko.stardewvalleywiki.com/영령의_전야제",
+    "얼음 축제": "https://ko.stardewvalleywiki.com/얼음_축제",
+    "오징어 축제": "https://ko.stardewvalleywiki.com/오징어_축제",
+    "야시장": "https://ko.stardewvalleywiki.com/야시장",
+    "겨울 별의 만찬": "https://ko.stardewvalleywiki.com/겨울_별의_만찬",
+    "새먼베리철": "https://ko.stardewvalleywiki.com/새먼베리",
+    "블랙베리철": "https://ko.stardewvalleywiki.com/블랙베리",
+    "1년 차: 지진 발생": "https://ko.stardewvalleywiki.com/철로",
+    "해변 추가 채집물": "https://ko.stardewvalleywiki.com/해변",
+    "여행 카트": "https://ko.stardewvalleywiki.com/여행_카트"
+  }
+}
