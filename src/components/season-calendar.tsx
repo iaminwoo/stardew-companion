@@ -7,6 +7,7 @@ import calendar from "@/data/calendar.json";
 import { mapGameWeather } from "@/data/broadcast";
 import { queenOfSauce } from "@/data/queen-of-sauce";
 import TodayBroadcast from "@/components/today-broadcast";
+import Facilities from "@/components/facilities";
 import { useGameState } from "@/components/use-game-state";
 
 type Season = Exclude<keyof typeof calendar, "wiki">;
@@ -137,5 +138,6 @@ export default function SeasonCalendar() {
       })}</div>
     </section>
     <section className="season-tabs" aria-label="계절 선택">{seasons.map((key) => <button key={key} className={key === season ? "active" : ""} onClick={() => setSelection({ season: key, day: selectedDay })}>{calendar[key].label}</button>)}</section>
+    <Facilities game={game} />
   </main>;
 }
