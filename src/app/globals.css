@@ -69,3 +69,12 @@
 .broadcast-picture { display:grid; place-items:center; width:36px; height:36px; }
 .broadcast-image { object-fit:contain; image-rendering:pixelated; }
 .broadcast-item strong { font-size:13px; }
+
+.hero h1 { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.hero .brand-mark { flex-shrink:0; }
+.today-button { flex-shrink:0; min-width:44px; min-height:44px; padding:0 8px; border:1px solid #c9d9c8; border-radius:12px; background:#f2f6eb; color:#4c735b; font-size:13px; font-weight:800; white-space:nowrap; cursor:pointer; }
+.today-button:disabled { opacity:.5; cursor:default; }
+.today-button:not(:disabled):hover { background:#e4efdf; }
+.today-button:focus-visible { outline:2px solid #557d66; outline-offset:2px; }
+.day-cell.game-today::after { content:"오늘"; position:absolute; top:5px; right:3px; padding:1px 3px; border-radius:5px; background:#dcecd8; color:#37674a; font-size:9px; font-weight:800; line-height:13px; }
+.schedule-hint { margin:4px 8px 0 0; color:#718178; font-size:12px; line-height:1.4; }

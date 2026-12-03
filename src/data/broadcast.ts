@@ -1,6 +1,6 @@
-export type Weather = "sunny" | "rain" | "greenRain" | "springWind" | "fallWind" | "storm" | "snow" | "festival";
+export type Weather = "sunny" | "rain" | "greenRain" | "springWind" | "fallWind" | "storm" | "snow" | "festival" | "wedding";
 type Display = { label: string; image: string };
-export type BroadcastData = { todayWeather: Weather | null; tomorrowWeather: Weather | null; dailyLuck: number | null; isSample: boolean };
+export type BroadcastData = { todayWeather: Weather | null; tomorrowWeather: Weather | null; dailyLuck: number | null };
 
 export const weatherDisplay: Record<Weather, Display> = {
   sunny: { label: "맑음", image: "SunAnimated.gif" },
@@ -11,6 +11,7 @@ export const weatherDisplay: Record<Weather, Display> = {
   storm: { label: "폭풍", image: "StormAnimated.gif" },
   snow: { label: "눈", image: "SnowAnimated.gif" },
   festival: { label: "축제", image: "FestivalWeatherAnimated.gif" },
+  wedding: { label: "결혼식", image: "FestivalWeatherAnimated.gif" },
 };
 
 const luckDisplay: Record<"maximum" | "veryGood" | "good" | "neutral" | "bad" | "veryBad" | "minimum", Display> = {
@@ -34,5 +35,16 @@ export function getLuckDisplay(value: number | null): Display | null {
   return luckDisplay.veryBad;
 }
 
-// Replace this sample object with game data when a source becomes available.
-export const sampleBroadcast: BroadcastData = { todayWeather: "sunny", tomorrowWeather: "rain", dailyLuck: 0.085, isSample: true };
+export function mapGameWeather(value: string | null | undefined, season: string): Weather | null {
+  switch (value?.toLowerCase()) {
+    case "sun": case "sunny": return "sunny";
+    case "rain": return "rain";
+    case "greenrain": return "greenRain";
+    case "wind": case "debris": return season === "spring" ? "springWind" : season === "fall" ? "fallWind" : null;
+    case "storm": case "lightning": return "storm";
+    case "snow": return "snow";
+    case "festival": return "festival";
+    case "wedding": return "wedding";
+    default: return null;
+  }
+}

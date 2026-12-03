@@ -1,0 +1,9 @@
+{
+  "Name": "Stardew Companion",
+  "Author": "iaminwoo",
+  "Version": "0.1.0",
+  "Description": "Read-only game information for Stardew Companion.",
+  "UniqueID": "iaminwoo.StardewCompanion",
+  "EntryDll": "StardewCompanion.dll",
+  "MinimumApiVersion": "4.5.2"
+}

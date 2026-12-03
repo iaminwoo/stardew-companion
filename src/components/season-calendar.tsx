@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import villagers from "@/data/villagers.json";
 import calendar from "@/data/calendar.json";
-import { sampleBroadcast } from "@/data/broadcast";
+import { mapGameWeather } from "@/data/broadcast";
 import TodayBroadcast from "@/components/today-broadcast";
+import { useGameState } from "@/components/use-game-state";
 
 type Season = Exclude<keyof typeof calendar, "wiki">;
 type Entries = Record<string, string>;
@@ -76,6 +77,9 @@ function periodsFor(season: Season): Period[] {
 
 export default function SeasonCalendar() {
   const [selection, setSelection] = useState<{ season: Season; day: number }>({ season: "spring", day: 13 });
+  const { state: game } = useGameState();
+  const gameFarmId = game?.farm_id, gameSeason = game?.season, gameDay = game?.day;
+  const previousGameDay = useRef<{ farmId: string; season: Season; day: number } | null>(null);
   const { season, day: selectedDay } = selection;
   const data = calendar[season];
   useEffect(() => {
@@ -86,11 +90,23 @@ export default function SeasonCalendar() {
     } catch {}
   }, []);
   useEffect(() => { localStorage.setItem("stardew-calendar-selection", JSON.stringify(selection)); }, [selection]);
+  useEffect(() => {
+    if (gameFarmId === undefined || gameSeason === undefined || gameDay === undefined) return;
+    const current = { farmId: gameFarmId, season: gameSeason, day: gameDay };
+    const previous = previousGameDay.current;
+    previousGameDay.current = current;
+    queueMicrotask(() => setSelection((selected) => {
+      if (selected.season === current.season && selected.day === current.day) return selected;
+      return !previous || previous.farmId !== current.farmId || (selected.season === previous.season && selected.day === previous.day)
+        ? { season: current.season, day: current.day }
+        : selected;
+    }));
+  }, [gameFarmId, gameSeason, gameDay]);
   const selectedEvents = eventsFor(season, selectedDay);
   const periods = periodsFor(season);
   return <main className={`app-shell season-${data.color}`}>
-    <header className="hero"><div className="brand-mark">🌿</div><h1>농장 달력</h1><span className="year-pill">반복 일정</span></header>
-    <TodayBroadcast data={sampleBroadcast} />
+    <header className="hero"><div className="brand-mark">🌿</div><h1>{game ? `${game.farm_name}${game.farm_name.trimEnd().endsWith("농장") ? "" : " 농장"}` : "농장 달력"}</h1></header>
+    <TodayBroadcast state={game} data={{ todayWeather: mapGameWeather(game?.today_weather, game?.season ?? ""), tomorrowWeather: mapGameWeather(game?.tomorrow_weather, game && game.day === 28 ? seasons[(seasons.indexOf(game.season) + 1) % 4] : game?.season ?? ""), dailyLuck: game?.daily_luck ?? null }} />
     <section className="season-tabs" aria-label="계절 선택">{seasons.map((key) => <button key={key} className={key === season ? "active" : ""} onClick={() => setSelection({ season: key, day: selectedDay })}>{calendar[key].label}</button>)}</section>
     <section className="calendar-card" aria-label={`${data.label} 달력`}>
       <div className="weekday-row">{weekdays.map((day, index) => <span className="weekday" key={day}><span className="weekday-icons">{weeklyEvents.filter(({ weekdays }) => weekdays.includes(index)).map(({ event }) => <span key={event.label} title={event.label}><EventIcon event={event} size={20} /></span>)}</span>{day}</span>)}</div>
@@ -100,8 +116,9 @@ export default function SeasonCalendar() {
         return <div className="calendar-week" key={week} style={{ gridTemplateRows: `minmax(64px, auto)${weekPeriods.length ? ` repeat(${weekPeriods.length}, auto)` : ""}` }}>
           {Array.from({ length: 7 }, (_, index) => {
             const day = start + index, events = eventsFor(season, day);
+            const isToday = game?.season === season && game.day === day;
             const visible = events.filter((event) => event.kind !== "cart" && !periods.some((period) => period.start <= day && period.end >= day && period.event.kind === event.kind));
-            return <button key={day} className={`day-cell ${day === selectedDay ? "selected" : ""} ${events.some((event) => event.kind === "festival") ? "festival-day" : ""}`} style={{ gridColumn: index + 1, gridRow: "1 / -1" }} onClick={() => setSelection({ season, day })} aria-pressed={day === selectedDay} aria-label={`${data.label} ${day}일${events.length ? `, ${events.map((event) => event.label).join(", ")}` : ""}`}>
+            return <button key={day} className={`day-cell ${day === selectedDay ? "selected" : ""} ${isToday ? "game-today" : ""} ${events.some((event) => event.kind === "festival") ? "festival-day" : ""}`} style={{ gridColumn: index + 1, gridRow: "1 / -1" }} onClick={() => setSelection({ season, day })} aria-pressed={day === selectedDay} aria-current={isToday ? "date" : undefined} aria-label={`${data.label} ${day}일${isToday ? ", 게임 속 오늘" : ""}${events.length ? `, ${events.map((event) => event.label).join(", ")}` : ""}`}>
               <span className="day-number">{day}</span><span className="day-events">{visible.map((event) => <span className="day-event" key={`${event.kind}-${event.label}`}><EventIcon event={event} size={24} /><span>{event.shortLabel}</span></span>)}</span>
             </button>;
           })}
@@ -109,7 +126,7 @@ export default function SeasonCalendar() {
         </div>;
       })}</div>
     </section>
-    <section className="schedule-card" aria-live="polite"><div className="schedule-top"><div><h2>{data.label} {selectedDay}일 <span>· {weekdays[(selectedDay - 1) % 7]}요일</span></h2></div></div>
+    <section className="schedule-card" aria-live="polite"><div className="schedule-top"><div><h2>{data.label} {selectedDay}일 <span>· {weekdays[(selectedDay - 1) % 7]}요일</span></h2><p className="schedule-hint">일정을 누르면 위키 페이지로 이동해요.</p></div><button className="today-button" type="button" disabled={!game} onClick={() => { if (game) setSelection({ season: game.season, day: game.day }); }}>오늘로 이동</button></div>
       {selectedEvents.length ? <div className="event-list">{selectedEvents.map((event) => <a className={`event-row ${event.kind}`} href={wikiFor(event)} target="_blank" rel="noopener noreferrer" key={`${event.kind}-${event.label}`}><span className="event-icon"><EventIcon event={event} size={30} /></span><div><strong>{event.label}</strong>{event.note && <p>{event.note}</p>}</div></a>)}</div> : <div className="quiet-day"><p>예정된 일정 없음</p></div>}
     </section>
   </main>;
