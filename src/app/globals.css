@@ -79,11 +79,12 @@ button { font: inherit; }
 .broadcast { margin-bottom: 13px; padding: 10px 11px 12px; }
 .broadcast-heading { display: flex; align-items: center; gap: 7px; padding: 0 2px 8px; }
 .broadcast-heading h2 { margin: 0; font-size: 16px; font-weight: 900; letter-spacing: -.03em; }
-.broadcast-sample {
+.hero-date {
   margin-left: auto;
-  color: #6e4a2c;
-  font-size: 11px;
-  font-weight: 700;
+  flex: none;
+  color: #50331f;
+  font-size: 13px;
+  font-weight: 800;
   white-space: nowrap;
 }
 .broadcast-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
@@ -103,8 +104,12 @@ button { font: inherit; }
 .broadcast-label { color: #79563b; font-size: 12px; font-weight: 700; }
 .broadcast-picture { display: grid; place-items: center; width: 36px; height: 36px; }
 .broadcast-item strong { color: #543820; font-size: 13px; }
+.living-broadcast { margin-top: 9px; padding: 8px 2px 0; border-top: 1px solid #bc8851; }
+.living-heading { display: flex; align-items: center; gap: 6px; }
+.living-heading h3 { margin: 0; font-size: 13px; font-weight: 700; }
+.living-broadcast p { margin: 4px 0 0; font-size: 13px; line-height: 1.5; white-space: pre-wrap; }
 
-.season-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 11px; }
+.season-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 11px; }
 .season-tabs button, .today-button {
   min-height: 44px;
   border: 2px solid #86502c;
@@ -211,7 +216,7 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 .calendar-week .period-bar.continues-before.continues-after { border-radius: 0; }
 .period-bar .icon-fallback { flex: none; width: 16px; height: 16px; }
 
-.schedule-card { margin-top: 13px; padding: 14px; }
+.schedule-card { margin-bottom: 13px; padding: 14px; }
 .schedule-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .schedule-top h2 { margin: 0; color: #50321d; font-size: 19px; font-weight: 700; letter-spacing: -.04em; }
 .schedule-top h2 span { color: #876043; font-size: 14px; font-weight: 500; letter-spacing: 0; }

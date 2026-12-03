@@ -14,9 +14,24 @@ export async function POST(request: Request) {
   if (length > 8192) return Response.json({ error: "요청이 너무 큽니다." }, { status: 413 });
   let body: unknown;
   try {
-    const raw = await request.text();
-    if (new TextEncoder().encode(raw).length > 8192) return Response.json({ error: "요청이 너무 큽니다." }, { status: 413 });
-    body = JSON.parse(raw);
+    const reader = request.body?.getReader();
+    if (!reader) return Response.json({ error: "잘못된 JSON" }, { status: 400 });
+    const chunks: Uint8Array[] = [];
+    let size = 0;
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > 8192) {
+        void reader.cancel().catch(() => {});
+        return Response.json({ error: "요청이 너무 큽니다." }, { status: 413 });
+      }
+      chunks.push(value);
+    }
+    const bytes = new Uint8Array(size);
+    let offset = 0;
+    for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
+    body = JSON.parse(new TextDecoder().decode(bytes));
   } catch { return Response.json({ error: "잘못된 JSON" }, { status: 400 }); }
   if (!validateGameState(body)) return Response.json({ error: "유효하지 않은 게임 상태" }, { status: 400 });
   try {

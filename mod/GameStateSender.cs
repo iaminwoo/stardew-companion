@@ -30,6 +30,7 @@ internal sealed class GameStateSender
     private bool running;
     private string? lastContent;
     private long lastTicks;
+    private DateTime lastWarningUtc = DateTime.MinValue;
 
     public GameStateSender(ModConfig config, IMonitor monitor) { this.config = config; this.monitor = monitor; }
 
@@ -79,7 +80,12 @@ internal sealed class GameStateSender
                     if (pending is not null) continue;
                     lastContent = null; // A later game event may retry the latest state.
                 }
-                monitor.Log("게임 상태를 전송하지 못했습니다. API 설정과 연결을 확인하세요. 다음 게임 상태 변경 시 다시 시도합니다.", LogLevel.Warn);
+                var now = DateTime.UtcNow;
+                if (now - lastWarningUtc >= TimeSpan.FromMinutes(1))
+                {
+                    lastWarningUtc = now;
+                    monitor.Log("게임 상태를 전송하지 못했습니다. API 설정과 연결을 확인하세요. 다음 게임 상태 변경 시 다시 시도합니다.", LogLevel.Warn);
+                }
             }
         }
     }
