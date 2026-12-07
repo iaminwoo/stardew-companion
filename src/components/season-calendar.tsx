@@ -10,6 +10,7 @@ import TodayBroadcast from "@/components/today-broadcast";
 import Facilities from "@/components/facilities";
 import Bundles from "@/components/bundles";
 import { useGameState } from "@/components/use-game-state";
+import { useBundleState } from "@/components/use-bundle-state";
 import type { GameState } from "@/lib/game-state";
 
 type Season = Exclude<keyof typeof calendar, "wiki">;
@@ -99,6 +100,7 @@ export default function SeasonCalendar() {
   const [tab, setTab] = useState<"today" | "calendar" | "bundles" | "facilities">("today");
   const [selection, setSelection] = useState<{ season: Season; day: number }>({ season: "spring", day: 13 });
   const { state: game } = useGameState();
+  const bundleState = useBundleState(game?.farm_id);
   const gameFarmId = game?.farm_id, gameSeason = game?.season, gameDay = game?.day;
   const previousGameDay = useRef<{ farmId: string; season: Season; day: number } | null>(null);
   const { season, day: selectedDay } = selection;
@@ -157,7 +159,7 @@ export default function SeasonCalendar() {
       <EventList events={selectedEvents} />
     </section>
     </>}
-    {tab === "bundles" && <Bundles />}
+    {tab === "bundles" && <Bundles state={bundleState?.data ?? null} loading={!!game && !bundleState} error={bundleState?.error ?? false} gameSeason={game?.season} />}
     {tab === "facilities" && <Facilities game={game} />}
     <nav className="bottom-nav" aria-label="주 메뉴">{([
       ["today", "오늘"], ["calendar", "달력"], ["bundles", "꾸러미"], ["facilities", "시설"],

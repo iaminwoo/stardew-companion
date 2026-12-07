@@ -17,7 +17,7 @@ export function formatBundleDuration(duration: NonNullable<BundleItem["duration"
   if (duration.value >= 1600) {
     const days = duration.value / 1600;
     const approximate = Number.isInteger(days) ? `${days}일` : `${Math.floor(days)}~${Math.ceil(days)}일`;
-    return `약 ${approximate} (${duration.value.toLocaleString("ko-KR")}분)`;
+    return `약 ${approximate}`;
   }
   const hours = Math.floor(duration.value / 60);
   const minutes = duration.value % 60;
