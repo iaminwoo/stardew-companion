@@ -8,6 +8,7 @@ namespace StardewCompanion;
 public sealed class ModEntry : Mod
 {
     private GameStateSender? sender;
+    private BundleStateSender? bundleSender;
     private GameSnapshot? lastSnapshot;
     private bool dayInitialized;
     private bool warnedAboutSync;
@@ -16,17 +17,82 @@ public sealed class ModEntry : Mod
     {
         var config = helper.ReadConfig<ModConfig>();
         sender = new GameStateSender(config, Monitor);
+        bundleSender = new BundleStateSender(config, Monitor);
         if (string.IsNullOrWhiteSpace(config.ApiToken)) Monitor.Log("게임 상태 전송 비활성화: config.json에 API 토큰을 설정하세요.", LogLevel.Info);
         helper.ConsoleCommands.Add("companion_info", "현재 농장과 접속 중인 플레이어 정보를 표시합니다.", ShowInfo);
-        helper.Events.GameLoop.SaveLoaded += (_, _) => { dayInitialized = false; warnedAboutSync = false; };
-        helper.Events.GameLoop.DayStarted += (_, _) => { dayInitialized = true; CaptureState(); };
+        helper.ConsoleCommands.Add("companion_bundles", "현재 월드의 꾸러미 구성과 제출 상태를 표시합니다.", ShowBundles);
+        helper.Events.GameLoop.SaveLoaded += (_, _) => { dayInitialized = false; warnedAboutSync = false; bundleSender?.Reset(); };
+        helper.Events.GameLoop.DayStarted += (_, _) => { dayInitialized = true; bundleSender?.AllowRetry(); CaptureState(); };
         helper.Events.GameLoop.DayEnding += (_, _) => dayInitialized = false;
-        helper.Events.GameLoop.TimeChanged += (_, _) => CaptureState();
+        helper.Events.GameLoop.TimeChanged += (_, _) => { bundleSender?.AllowRetry(); CaptureState(); };
+        helper.Events.GameLoop.UpdateTicked += (_, e) => {
+            if (!e.IsMultipleOf(60) || !Context.IsWorldReady) return;
+            var result = BundleReader.Read(Helper, dayInitialized);
+            bundleSender?.Observe(Game1.uniqueIDForThisGame.ToString(CultureInfo.InvariantCulture), result.Bundles);
+        };
         helper.Events.GameLoop.ReturnedToTitle += (_, _) => {
             if (lastSnapshot is not null) sender?.Enqueue(lastSnapshot with { Online = false });
             lastSnapshot = null;
             dayInitialized = false;
+            bundleSender?.Reset();
         };
+    }
+
+    private void ShowBundles(string command, string[] args)
+    {
+        if (!Context.IsWorldReady)
+        {
+            Monitor.Log("게임 저장을 불러온 후 companion_bundles 명령어를 입력해 주세요.", LogLevel.Info);
+            return;
+        }
+
+        var result = BundleReader.Read(Helper, dayInitialized);
+        if (result.Bundles is not { } bundles)
+        {
+            Monitor.Log($"꾸러미 확인 불가: {result.Error}", LogLevel.Warn);
+            if (result.Diagnostic is { } diagnostic) LogBundleDiagnostic(diagnostic);
+            return;
+        }
+
+        Monitor.Log($"꾸러미 총 {bundles.Count}개 / 완료 {bundles.Count(bundle => bundle.Complete)}개", LogLevel.Info);
+        foreach (var room in bundles.GroupBy(bundle => bundle.Room))
+        {
+            string roomStatus = room.First().RoomComplete switch { true => "완료", false => "미완료", null => "확인 불가" };
+            Monitor.Log($"[{room.Key}] 방 완료: {roomStatus}", LogLevel.Info);
+            foreach (var bundle in room)
+            {
+                string open = bundle.Unlocked switch { true => "개방", false => "미개방", null => "확인 불가" };
+                Monitor.Log($"  #{bundle.Number} {bundle.Name} | {(bundle.Complete ? "완료" : "미완료")} | {open} | {bundle.Slots.Count}개 중 {bundle.RequiredSlots}개 필요", LogLevel.Info);
+                foreach (var slot in bundle.Slots)
+                {
+                    string submitted = slot.Submitted switch { true => "제출 완료", false => "미제출", null => "알 수 없음" };
+                    string requirement = slot.Kind == "골드" ? $"골드 {slot.Quantity}G" : $"{slot.Kind} ID {slot.Id} × {slot.Quantity}, 품질 {slot.Quality}";
+                    Monitor.Log($"    [{slot.Index + 1}] {requirement} | {submitted}", LogLevel.Info);
+                }
+            }
+        }
+    }
+
+    private void LogBundleDiagnostic(BundleDiagnostic diagnostic)
+    {
+        string[] fields = diagnostic.Definition.Split('/');
+        string name = fields.Length > 0 && !string.IsNullOrWhiteSpace(fields[0]) ? fields[0] : "확인 불가";
+        string[] tokens = fields.Length > 2 ? fields[2].Split(' ', StringSplitOptions.RemoveEmptyEntries) : Array.Empty<string>();
+        int parsedCount = tokens.Length / 3;
+        string needed = fields.Length < 3 ? "확인 불가" : fields.Length > 4 && !string.IsNullOrWhiteSpace(fields[4])
+            ? fields[4] : $"{parsedCount} (기본값: 요구 항목 수)";
+
+        Monitor.Log($"꾸러미 진단: #{diagnostic.Number} {name} / 방: {diagnostic.Room} / 역할: {(Context.IsMainPlayer ? "호스트" : "게스트")}", LogLevel.Warn);
+        Monitor.Log($"원본 꾸러미 구성: {diagnostic.Definition}", LogLevel.Warn);
+        Monitor.Log($"요구 아이템 수: {parsedCount} (토큰 {tokens.Length}개) / 필요 제출 슬롯 수: {needed}", LogLevel.Warn);
+        if (parsedCount == 0) Monitor.Log("파싱된 요구 아이템: 없음", LogLevel.Warn);
+        for (int i = 0; i < parsedCount; i++)
+            Monitor.Log($"요구 항목 [{i + 1}]: ID={tokens[i * 3]}, 수량={tokens[i * 3 + 1]}, 품질={tokens[i * 3 + 2]}", LogLevel.Warn);
+        if (tokens.Length % 3 != 0)
+            Monitor.Log($"파싱되지 않은 나머지 토큰: {string.Join(" ", tokens.Skip(parsedCount * 3))}", LogLevel.Warn);
+        Monitor.Log($"원본 제출 상태 배열 길이: {diagnostic.States.Length}", LogLevel.Warn);
+        Monitor.Log($"원본 제출 상태 배열: [{string.Join(", ", diagnostic.States.Select(state => state ? "true" : "false"))}]", LogLevel.Warn);
+        Monitor.Log($"유효성 검사 실패 이유: {diagnostic.Reason}", LogLevel.Warn);
     }
 
     private void CaptureState()

@@ -1,0 +1,4598 @@
+[
+  {
+    "id": "standard:Pantry/0",
+    "gameId": "Pantry/0",
+    "variant": "standard",
+    "room": "Pantry",
+    "nameEn": "Spring Crops",
+    "nameKo": "봄 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "24",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "188",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "190",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "192",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "성장 촉진제",
+      "nameEn": "Speed-Gro",
+      "quantity": 20
+    },
+    "gameBundleId": "Spring Crops",
+    "slotIndex": 0,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Pantry/1",
+    "gameId": "Pantry/1",
+    "variant": "standard",
+    "room": "Pantry",
+    "nameEn": "Summer Crops",
+    "nameKo": "여름 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "256",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "260",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "258",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "254",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "고급 스프링클러",
+      "nameEn": "Quality Sprinkler",
+      "quantity": 1
+    },
+    "gameBundleId": "Summer Crops",
+    "slotIndex": 1,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Pantry/2",
+    "gameId": "Pantry/2",
+    "variant": "standard",
+    "room": "Pantry",
+    "nameEn": "Fall Crops",
+    "nameKo": "가을 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "270",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "272",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "276",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "280",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "양봉장",
+      "nameEn": "Bee House",
+      "quantity": 1
+    },
+    "gameBundleId": "Fall Crops",
+    "slotIndex": 2,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Pantry/3",
+    "gameId": "Pantry/3",
+    "variant": "standard",
+    "room": "Pantry",
+    "nameEn": "Quality Crops",
+    "nameKo": "고품질 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "24",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "254",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "276",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "270",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "절임통",
+      "nameEn": "Preserves Jar",
+      "quantity": 1
+    },
+    "gameBundleId": "Quality Crops",
+    "slotIndex": 3,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Pantry/4",
+    "gameId": "Pantry/4",
+    "variant": "standard",
+    "room": "Pantry",
+    "nameEn": "Animal",
+    "nameKo": "동물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "186",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "182",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "174",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "438",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "440",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "442",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "치즈 착제기",
+      "nameEn": "Cheese Press",
+      "quantity": 1
+    },
+    "gameBundleId": "Animal",
+    "slotIndex": 4,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Pantry/5",
+    "gameId": "Pantry/5",
+    "variant": "standard",
+    "room": "Pantry",
+    "nameEn": "Artisan",
+    "nameKo": "장인",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "432",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "428",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "426",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "424",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "340",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "344",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "613",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "634",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "635",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "636",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "637",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "638",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 6,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "술통",
+      "nameEn": "Keg",
+      "quantity": 1
+    },
+    "gameBundleId": "Artisan",
+    "slotIndex": 5,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Crafts Room/13",
+    "gameId": "Crafts Room/13",
+    "variant": "standard",
+    "room": "Crafts Room",
+    "nameEn": "Spring Foraging",
+    "nameKo": "봄 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "16",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "18",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "20",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "22",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "봄 씨앗 모음",
+      "nameEn": "Spring Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Spring Foraging",
+    "slotIndex": 13,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Crafts Room/14",
+    "gameId": "Crafts Room/14",
+    "variant": "standard",
+    "room": "Crafts Room",
+    "nameEn": "Summer Foraging",
+    "nameKo": "여름 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "396",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "398",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "402",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "여름 씨앗 모음",
+      "nameEn": "Summer Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Summer Foraging",
+    "slotIndex": 14,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Crafts Room/15",
+    "gameId": "Crafts Room/15",
+    "variant": "standard",
+    "room": "Crafts Room",
+    "nameEn": "Fall Foraging",
+    "nameKo": "가을 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "404",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "406",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "408",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "410",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "가을 씨앗 모음",
+      "nameEn": "Fall Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Fall Foraging",
+    "slotIndex": 15,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Crafts Room/16",
+    "gameId": "Crafts Room/16",
+    "variant": "standard",
+    "room": "Crafts Room",
+    "nameEn": "Winter Foraging",
+    "nameKo": "겨울 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "412",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "414",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "416",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "418",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "겨울 씨앗 모음",
+      "nameEn": "Winter Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Winter Foraging",
+    "slotIndex": 16,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Crafts Room/17",
+    "gameId": "Crafts Room/17",
+    "variant": "standard",
+    "room": "Crafts Room",
+    "nameEn": "Construction",
+    "nameKo": "건축",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "388",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "388",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "390",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "709",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "숯 가마",
+      "nameEn": "Charcoal Kiln",
+      "quantity": 1
+    },
+    "gameBundleId": "Construction",
+    "slotIndex": 17,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Crafts Room/19",
+    "gameId": "Crafts Room/19",
+    "variant": "standard",
+    "room": "Crafts Room",
+    "nameEn": "Exotic Foraging",
+    "nameKo": "특수 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "88",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "90",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "78",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "420",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "422",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "724",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "725",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "726",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "257",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "가을의 수확",
+      "nameEn": "Autumn's Bounty",
+      "quantity": 5
+    },
+    "gameBundleId": "Exotic Foraging",
+    "slotIndex": 19,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Fish Tank/6",
+    "gameId": "Fish Tank/6",
+    "variant": "standard",
+    "room": "Fish Tank",
+    "nameEn": "River Fish",
+    "nameKo": "강 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "145",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "143",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "706",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "699",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "디럭스 미끼",
+      "nameEn": "Deluxe Bait",
+      "quantity": 30
+    },
+    "gameBundleId": "River Fish",
+    "slotIndex": 6,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Fish Tank/7",
+    "gameId": "Fish Tank/7",
+    "variant": "standard",
+    "room": "Fish Tank",
+    "nameEn": "Lake Fish",
+    "nameKo": "호수 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "136",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "142",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "700",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "698",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "꾸며진 회전식 미끼",
+      "nameEn": "Dressed Spinner",
+      "quantity": 1
+    },
+    "gameBundleId": "Lake Fish",
+    "slotIndex": 7,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Fish Tank/8",
+    "gameId": "Fish Tank/8",
+    "variant": "standard",
+    "room": "Fish Tank",
+    "nameEn": "Ocean Fish",
+    "nameKo": "바다 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "131",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "130",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "150",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "701",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "워프 토템: 해변",
+      "nameEn": "Warp Totem: Beach",
+      "quantity": 5
+    },
+    "gameBundleId": "Ocean Fish",
+    "slotIndex": 8,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Fish Tank/9",
+    "gameId": "Fish Tank/9",
+    "variant": "standard",
+    "room": "Fish Tank",
+    "nameEn": "Night Fishing",
+    "nameKo": "밤 낚시",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "140",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "132",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "148",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "빛 반지",
+      "nameEn": "Glow Ring",
+      "quantity": 1
+    },
+    "gameBundleId": "Night Fishing",
+    "slotIndex": 9,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Fish Tank/10",
+    "gameId": "Fish Tank/10",
+    "variant": "standard",
+    "room": "Fish Tank",
+    "nameEn": "Specialty Fish",
+    "nameKo": "특별한 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "128",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "156",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "164",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "734",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "바다의 요리",
+      "nameEn": "Dish O' The Sea",
+      "quantity": 5
+    },
+    "gameBundleId": "Specialty Fish",
+    "slotIndex": 10,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Fish Tank/11",
+    "gameId": "Fish Tank/11",
+    "variant": "standard",
+    "room": "Fish Tank",
+    "nameEn": "Crab Pot",
+    "nameKo": "게잡이 통발",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "715",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "716",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "717",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "718",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "719",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "720",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "721",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "722",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "723",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "372",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "게잡이 통발",
+      "nameEn": "Crab Pot",
+      "quantity": 3
+    },
+    "gameBundleId": "Crab Pot",
+    "slotIndex": 11,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Boiler Room/20",
+    "gameId": "Boiler Room/20",
+    "variant": "standard",
+    "room": "Boiler Room",
+    "nameEn": "Blacksmith's",
+    "nameKo": "대장장이",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "334",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "335",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "336",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "용광로",
+      "nameEn": "Furnace",
+      "quantity": 1
+    },
+    "gameBundleId": "Blacksmith's",
+    "slotIndex": 20,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Boiler Room/21",
+    "gameId": "Boiler Room/21",
+    "variant": "standard",
+    "room": "Boiler Room",
+    "nameEn": "Geologist's",
+    "nameKo": "지질학자",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "80",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "86",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "84",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "82",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "전 정동석",
+      "nameEn": "Omni Geode",
+      "quantity": 5
+    },
+    "gameBundleId": "Geologist's",
+    "slotIndex": 21,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Boiler Room/22",
+    "gameId": "Boiler Room/22",
+    "variant": "standard",
+    "room": "Boiler Room",
+    "nameEn": "Adventurer's",
+    "nameKo": "모험가",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "766",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "767",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "768",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "769",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "작은자석 반지",
+      "nameEn": "Small Magnet Ring",
+      "quantity": 1
+    },
+    "gameBundleId": "Adventurer's",
+    "slotIndex": 22,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Vault/23",
+    "gameId": "Vault/23",
+    "variant": "standard",
+    "room": "Vault",
+    "nameEn": "2,500g",
+    "nameKo": "2,500골드",
+    "slots": [],
+    "requiredSlots": 1,
+    "randomPick": null,
+    "money": 2500,
+    "reward": {
+      "nameKo": "초콜릿 케이크",
+      "nameEn": "Chocolate Cake",
+      "quantity": 3
+    },
+    "gameBundleId": "2,500g",
+    "slotIndex": 23,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Vault/24",
+    "gameId": "Vault/24",
+    "variant": "standard",
+    "room": "Vault",
+    "nameEn": "5,000g",
+    "nameKo": "5,000골드",
+    "slots": [],
+    "requiredSlots": 1,
+    "randomPick": null,
+    "money": 5000,
+    "reward": {
+      "nameKo": "고급 비료",
+      "nameEn": "Quality Fertilizer",
+      "quantity": 30
+    },
+    "gameBundleId": "5,000g",
+    "slotIndex": 24,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Vault/25",
+    "gameId": "Vault/25",
+    "variant": "standard",
+    "room": "Vault",
+    "nameEn": "10,000g",
+    "nameKo": "10,000골드",
+    "slots": [],
+    "requiredSlots": 1,
+    "randomPick": null,
+    "money": 10000,
+    "reward": {
+      "nameKo": "피뢰침",
+      "nameEn": "Lightning Rod",
+      "quantity": 1
+    },
+    "gameBundleId": "10,000g",
+    "slotIndex": 25,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Vault/26",
+    "gameId": "Vault/26",
+    "variant": "standard",
+    "room": "Vault",
+    "nameEn": "25,000g",
+    "nameKo": "25,000골드",
+    "slots": [],
+    "requiredSlots": 1,
+    "randomPick": null,
+    "money": 25000,
+    "reward": {
+      "nameKo": "결정생성기",
+      "nameEn": "Crystalarium",
+      "quantity": 1
+    },
+    "gameBundleId": "25,000g",
+    "slotIndex": 26,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Bulletin Board/31",
+    "gameId": "Bulletin Board/31",
+    "variant": "standard",
+    "room": "Bulletin Board",
+    "nameEn": "Chef's",
+    "nameKo": "요리사",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "724",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "259",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "430",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "376",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "228",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "194",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 6,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "핑크 케이크",
+      "nameEn": "Pink Cake",
+      "quantity": 3
+    },
+    "gameBundleId": "Chef's",
+    "slotIndex": 31,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Bulletin Board/32",
+    "gameId": "Bulletin Board/32",
+    "variant": "standard",
+    "room": "Bulletin Board",
+    "nameEn": "Field Research",
+    "nameKo": "현장 연구",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "422",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "392",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "702",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "536",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "재활용 기계",
+      "nameEn": "Recycling Machine",
+      "quantity": 1
+    },
+    "gameBundleId": "Field Research",
+    "slotIndex": 32,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Bulletin Board/33",
+    "gameId": "Bulletin Board/33",
+    "variant": "standard",
+    "room": "Bulletin Board",
+    "nameEn": "Enchanter's",
+    "nameKo": "마법사",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "725",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "348",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "446",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "637",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "금 주괴",
+      "nameEn": "Gold Bar",
+      "quantity": 5
+    },
+    "gameBundleId": "Enchanter's",
+    "slotIndex": 33,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Bulletin Board/34",
+    "gameId": "Bulletin Board/34",
+    "variant": "standard",
+    "room": "Bulletin Board",
+    "nameEn": "Dye",
+    "nameKo": "염료",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "420",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "397",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "421",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "444",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "62",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "266",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 6,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "씨앗 생성기",
+      "nameEn": "Seed Maker",
+      "quantity": 1
+    },
+    "gameBundleId": "Dye",
+    "slotIndex": 34,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Bulletin Board/35",
+    "gameId": "Bulletin Board/35",
+    "variant": "standard",
+    "room": "Bulletin Board",
+    "nameEn": "Fodder",
+    "nameKo": "사료",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "262",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "178",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "613",
+            "quantity": 3,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "히터",
+      "nameEn": "Heater",
+      "quantity": 1
+    },
+    "gameBundleId": "Fodder",
+    "slotIndex": 35,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "standard:Abandoned Joja Mart/36",
+    "gameId": "Abandoned Joja Mart/36",
+    "variant": "standard",
+    "room": "Abandoned Joja Mart",
+    "nameEn": "The Missing",
+    "nameKo": "잃어버린",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "348",
+            "quantity": 1,
+            "quality": 1
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "807",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "74",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "454",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "795",
+            "quantity": 1,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "445",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "영화관",
+      "nameEn": "Movie Theater",
+      "quantity": 1
+    },
+    "gameBundleId": "The Missing",
+    "slotIndex": 36,
+    "sprite": null,
+    "wiki": "https://ko.stardewvalleywiki.com/꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Spring Foraging",
+    "gameId": "Crafts Room/13",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Spring Foraging",
+    "nameKo": "봄 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "16",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "18",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "20",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "22",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "399",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "봄 씨앗 모음",
+      "nameEn": "Spring Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Spring Foraging",
+    "slotIndex": 0,
+    "sprite": "13",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Summer Foraging",
+    "gameId": "Crafts Room/14",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Summer Foraging",
+    "nameKo": "여름 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "398",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "396",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "402",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": 3,
+    "money": null,
+    "reward": {
+      "nameKo": "여름 씨앗 모음",
+      "nameEn": "Summer Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Summer Foraging",
+    "slotIndex": 1,
+    "sprite": "14",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Fall Foraging",
+    "gameId": "Crafts Room/15",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Fall Foraging",
+    "nameKo": "가을 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "404",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "406",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "408",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "410",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "가을 씨앗 모음",
+      "nameEn": "Fall Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Fall Foraging",
+    "slotIndex": 2,
+    "sprite": "15",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Winter Foraging",
+    "gameId": "Crafts Room/16",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Winter Foraging",
+    "nameKo": "겨울 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "412",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "414",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "416",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "418",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "283",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "겨울 씨앗 모음",
+      "nameEn": "Winter Seeds",
+      "quantity": 30
+    },
+    "gameBundleId": "Winter Foraging",
+    "slotIndex": 3,
+    "sprite": "16",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Construction",
+    "gameId": "Crafts Room/17",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Construction",
+    "nameKo": "건축",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "388",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "388",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "390",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "709",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "숯 가마",
+      "nameEn": "Charcoal Kiln",
+      "quantity": 1
+    },
+    "gameBundleId": "Construction",
+    "slotIndex": 4,
+    "sprite": "17",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Sticky",
+    "gameId": "Crafts Room/17",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Sticky",
+    "nameKo": "끈적한",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "92",
+            "quantity": 500,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 1,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "숯 가마",
+      "nameEn": "Charcoal Kiln",
+      "quantity": 1
+    },
+    "gameBundleId": "Sticky",
+    "slotIndex": 4,
+    "sprite": "LooseSprites\\BundleSprites:10",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Forest",
+    "gameId": "Crafts Room/17",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Forest",
+    "nameKo": "숲",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "Moss",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "771",
+            "quantity": 200,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "309",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "310",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": 3,
+    "money": null,
+    "reward": {
+      "nameKo": "숯 가마",
+      "nameEn": "Charcoal Kiln",
+      "quantity": 1
+    },
+    "gameBundleId": "Forest",
+    "slotIndex": 4,
+    "sprite": "LooseSprites\\BundleSprites:12",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Exotic Foraging",
+    "gameId": "Crafts Room/19",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Exotic Foraging",
+    "nameKo": "특수 채집",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "88",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "90",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "78",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "420",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "422",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "724",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "725",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "726",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "257",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "가을의 수확",
+      "nameEn": "Autumn's Bounty",
+      "quantity": 5
+    },
+    "gameBundleId": "Exotic Foraging",
+    "slotIndex": 5,
+    "sprite": "19",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Crafts Room/Wild Medicine",
+    "gameId": "Crafts Room/19",
+    "variant": "remixed",
+    "room": "Crafts Room",
+    "nameEn": "Wild Medicine",
+    "nameKo": "야생의 의약품",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "422",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "259",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "157",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "304",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "야외 요리 키트",
+      "nameEn": "Cookout Kit",
+      "quantity": 2
+    },
+    "gameBundleId": "Wild Medicine",
+    "slotIndex": 5,
+    "sprite": "LooseSprites\\BundleSprites:9",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Spring Crops",
+    "gameId": "Pantry/0",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Spring Crops",
+    "nameKo": "봄 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "24",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "188",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "190",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "192",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "250",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "Carrot",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "성장 촉진제",
+      "nameEn": "Speed-Gro",
+      "quantity": 20
+    },
+    "gameBundleId": "Spring Crops",
+    "slotIndex": 0,
+    "sprite": "0",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Summer Crops",
+    "gameId": "Pantry/1",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Summer Crops",
+    "nameKo": "여름 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "256",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "260",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "258",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "254",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "SummerSquash",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "고급 스프링클러",
+      "nameEn": "Quality Sprinkler",
+      "quantity": 1
+    },
+    "gameBundleId": "Summer Crops",
+    "slotIndex": 1,
+    "sprite": "1",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Fall Crops",
+    "gameId": "Pantry/2",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Fall Crops",
+    "nameKo": "가을 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "270",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "272",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "276",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "280",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "Broccoli",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "양봉장",
+      "nameEn": "Bee House",
+      "quantity": 1
+    },
+    "gameBundleId": "Fall Crops",
+    "slotIndex": 2,
+    "sprite": "2",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Quality Crops",
+    "gameId": "Pantry/3",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Quality Crops",
+    "nameKo": "고품질 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "24",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "188",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "190",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "192",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "254",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "260",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "258",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "276",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "272",
+            "quantity": 5,
+            "quality": 2
+          },
+          {
+            "itemId": "280",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "270",
+            "quantity": 5,
+            "quality": 2
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "절임통",
+      "nameEn": "Preserves Jar",
+      "quantity": 1
+    },
+    "gameBundleId": "Quality Crops",
+    "slotIndex": 3,
+    "sprite": "3",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Rare Crops",
+    "gameId": "Pantry/3",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Rare Crops",
+    "nameKo": "희귀 작물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "454",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "417",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 1,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "절임통",
+      "nameEn": "Preserves Jar",
+      "quantity": 1
+    },
+    "gameBundleId": "Rare Crops",
+    "slotIndex": 3,
+    "sprite": "LooseSprites\\BundleSprites:3",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Animal",
+    "gameId": "Pantry/4",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Animal",
+    "nameKo": "동물",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "186",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "182",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "174",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "438",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "440",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "442",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "치즈 착제기",
+      "nameEn": "Cheese Press",
+      "quantity": 1
+    },
+    "gameBundleId": "Animal",
+    "slotIndex": 4,
+    "sprite": "4",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Fish Farmer's",
+    "gameId": "Pantry/4",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Fish Farmer's",
+    "nameKo": "양식업자",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "812",
+            "quantity": 15,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "447",
+            "quantity": 15,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "814",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "지렁이 통",
+      "nameEn": "Worm Bin",
+      "quantity": 1
+    },
+    "gameBundleId": "Fish Farmer's",
+    "slotIndex": 4,
+    "sprite": "LooseSprites\\BundleSprites:8",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Garden",
+    "gameId": "Pantry/4",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Garden",
+    "nameKo": "정원",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "591",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "593",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "595",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "597",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "421",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "고급 스프링클러",
+      "nameEn": "Quality Sprinkler",
+      "quantity": 1
+    },
+    "gameBundleId": "Garden",
+    "slotIndex": 4,
+    "sprite": "LooseSprites\\BundleSprites:7",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Artisan",
+    "gameId": "Pantry/5",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Artisan",
+    "nameKo": "장인",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "432",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "428",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "426",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "424",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "340",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "344",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "613",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "634",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "635",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "636",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "637",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "638",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 6,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "술통",
+      "nameEn": "Keg",
+      "quantity": 1
+    },
+    "gameBundleId": "Artisan",
+    "slotIndex": 5,
+    "sprite": "5",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Pantry/Brewer's",
+    "gameId": "Pantry/5",
+    "variant": "remixed",
+    "room": "Pantry",
+    "nameEn": "Brewer's",
+    "nameKo": "양조업자",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "459",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "348",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "350",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "303",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "614",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "술통",
+      "nameEn": "Keg",
+      "quantity": 1
+    },
+    "gameBundleId": "Brewer's",
+    "slotIndex": 5,
+    "sprite": "LooseSprites\\BundleSprites:2",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/River Fish",
+    "gameId": "Fish Tank/6",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "River Fish",
+    "nameKo": "강 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "145",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "143",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "706",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "699",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "디럭스 미끼",
+      "nameEn": "Deluxe Bait",
+      "quantity": 30
+    },
+    "gameBundleId": "River Fish",
+    "slotIndex": 0,
+    "sprite": "6",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Lake Fish",
+    "gameId": "Fish Tank/7",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Lake Fish",
+    "nameKo": "호수 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "136",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "142",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "700",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "698",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "꾸며진 회전식 미끼",
+      "nameEn": "Dressed Spinner",
+      "quantity": 1
+    },
+    "gameBundleId": "Lake Fish",
+    "slotIndex": 1,
+    "sprite": "7",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Ocean Fish",
+    "gameId": "Fish Tank/8",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Ocean Fish",
+    "nameKo": "바다 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "131",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "130",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "150",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "701",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "워프 토템: 해변",
+      "nameEn": "Warp Totem: Beach",
+      "quantity": 5
+    },
+    "gameBundleId": "Ocean Fish",
+    "slotIndex": 2,
+    "sprite": "8",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Night Fishing",
+    "gameId": "Fish Tank/9",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Night Fishing",
+    "nameKo": "밤 낚시",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "140",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "132",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "148",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": 3,
+    "money": null,
+    "reward": {
+      "nameKo": "빛 반지",
+      "nameEn": "Glow Ring",
+      "quantity": 1
+    },
+    "gameBundleId": "Night Fishing",
+    "slotIndex": 3,
+    "sprite": "9",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Crab Pot",
+    "gameId": "Fish Tank/10",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Crab Pot",
+    "nameKo": "게잡이 통발",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "715",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "716",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "717",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "718",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "719",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "720",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "721",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "722",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "723",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "372",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "게잡이 통발",
+      "nameEn": "Crab Pot",
+      "quantity": 3
+    },
+    "gameBundleId": "Crab Pot",
+    "slotIndex": 4,
+    "sprite": "11",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Specialty Fish",
+    "gameId": "Fish Tank/11",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Specialty Fish",
+    "nameKo": "특별한 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "128",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "156",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "164",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "734",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "바다의 요리",
+      "nameEn": "Dish O' The Sea",
+      "quantity": 5
+    },
+    "gameBundleId": "Specialty Fish",
+    "slotIndex": 5,
+    "sprite": "10",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Quality Fish",
+    "gameId": "Fish Tank/11",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Quality Fish",
+    "nameKo": "고급 물고기",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "136",
+            "quantity": 1,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "706",
+            "quantity": 1,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "130",
+            "quantity": 1,
+            "quality": 2
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "140",
+            "quantity": 1,
+            "quality": 2
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "바다의 요리",
+      "nameEn": "Dish O' The Sea",
+      "quantity": 5
+    },
+    "gameBundleId": "Quality Fish",
+    "slotIndex": 5,
+    "sprite": "LooseSprites\\BundleSprites:4",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Fish Tank/Master Fisher's",
+    "gameId": "Fish Tank/11",
+    "variant": "remixed",
+    "room": "Fish Tank",
+    "nameEn": "Master Fisher's",
+    "nameKo": "낚시의 달인",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "162",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "165",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "149",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "800",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "바다의 요리",
+      "nameEn": "Dish O' The Sea",
+      "quantity": 5
+    },
+    "gameBundleId": "Master Fisher's",
+    "slotIndex": 5,
+    "sprite": "12",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Boiler Room/Blacksmith's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Boiler Room",
+    "nameEn": "Blacksmith's",
+    "nameKo": "대장장이",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "334",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "335",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "336",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "용광로",
+      "nameEn": "Furnace",
+      "quantity": 1
+    },
+    "gameBundleId": "Blacksmith's",
+    "slotIndex": null,
+    "sprite": "20",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Boiler Room/Geologist's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Boiler Room",
+    "nameEn": "Geologist's",
+    "nameKo": "지질학자",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "80",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "86",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "84",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "82",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "전 정동석",
+      "nameEn": "Omni Geode",
+      "quantity": 5
+    },
+    "gameBundleId": "Geologist's",
+    "slotIndex": null,
+    "sprite": "21",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Boiler Room/Adventurer's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Boiler Room",
+    "nameEn": "Adventurer's",
+    "nameKo": "모험가",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "766",
+            "quantity": 99,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "767",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "768",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "769",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "881",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": 4,
+    "money": null,
+    "reward": {
+      "nameKo": "작은자석 반지",
+      "nameEn": "Small Magnet Ring",
+      "quantity": 1
+    },
+    "gameBundleId": "Adventurer's",
+    "slotIndex": null,
+    "sprite": "22",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Boiler Room/Treasure Hunter's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Boiler Room",
+    "nameEn": "Treasure Hunter's",
+    "nameKo": "보물 사냥꾼",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "66",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "68",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "60",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "72",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "64",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "62",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 5,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "행운의 점심",
+      "nameEn": "Lucky Lunch",
+      "quantity": 1
+    },
+    "gameBundleId": "Treasure Hunter's",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:1",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Boiler Room/Engineer's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Boiler Room",
+    "nameEn": "Engineer's",
+    "nameKo": "기술자의",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "386",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "787",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "338",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "용광로",
+      "nameEn": "Furnace",
+      "quantity": 2
+    },
+    "gameBundleId": "Engineer's",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:11",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Chef's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Chef's",
+    "nameKo": "요리사",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "724",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "259",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "430",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "376",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "228",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "194",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 6,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "핑크 케이크",
+      "nameEn": "Pink Cake",
+      "quantity": 1
+    },
+    "gameBundleId": "Chef's",
+    "slotIndex": null,
+    "sprite": "31",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Dye",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Dye",
+    "nameKo": "염료",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "420",
+            "quantity": 1,
+            "quality": 0
+          },
+          {
+            "itemId": "284",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "397",
+            "quantity": 1,
+            "quality": 0
+          },
+          {
+            "itemId": "300",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "421",
+            "quantity": 1,
+            "quality": 0
+          },
+          {
+            "itemId": "268",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "444",
+            "quantity": 1,
+            "quality": 0
+          },
+          {
+            "itemId": "90",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "62",
+            "quantity": 1,
+            "quality": 0
+          },
+          {
+            "itemId": "258",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "266",
+            "quantity": 1,
+            "quality": 0
+          },
+          {
+            "itemId": "337",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 6,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "씨앗 생성기",
+      "nameEn": "Seed Maker",
+      "quantity": 1
+    },
+    "gameBundleId": "Dye",
+    "slotIndex": null,
+    "sprite": "34",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Field Research",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Field Research",
+    "nameKo": "현장 연구",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "422",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "392",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "702",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "536",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "재활용 기계",
+      "nameEn": "Recycling Machine",
+      "quantity": 1
+    },
+    "gameBundleId": "Field Research",
+    "slotIndex": null,
+    "sprite": "32",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Fodder",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Fodder",
+    "nameKo": "사료",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "262",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "178",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "613",
+            "quantity": 3,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "히터",
+      "nameEn": "Heater",
+      "quantity": 1
+    },
+    "gameBundleId": "Fodder",
+    "slotIndex": null,
+    "sprite": "35",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Enchanter's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Enchanter's",
+    "nameKo": "마법사",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "725",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "348",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "446",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "637",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 4,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "금 주괴",
+      "nameEn": "Gold Bar",
+      "quantity": 5
+    },
+    "gameBundleId": "Enchanter's",
+    "slotIndex": null,
+    "sprite": "33",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Children's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Children's",
+    "nameKo": "어린이",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "103",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "233",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "223",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "296",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "배터리 팩",
+      "nameEn": "Battery",
+      "quantity": 3
+    },
+    "gameBundleId": "Children's",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:0",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Forager's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Forager's",
+    "nameKo": "채집가",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "296",
+            "quantity": 50,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "410",
+            "quantity": 50,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "406",
+            "quantity": 15,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "수액 채취기",
+      "nameEn": "Tapper",
+      "quantity": 3
+    },
+    "gameBundleId": "Forager's",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:5",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Home Cook's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Home Cook's",
+    "nameKo": "가정식",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "category:-5",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "category:-6",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "246",
+            "quantity": 100,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "완벽한 아침",
+      "nameEn": "Complete Breakfast",
+      "quantity": 5
+    },
+    "gameBundleId": "Home Cook's",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:6",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Helper's",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Helper's",
+    "nameKo": "도우미",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "PrizeTicket",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "MysteryBox",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "별방울차",
+      "nameEn": "Stardrop Tea",
+      "quantity": 1
+    },
+    "gameBundleId": "Helper's",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:13",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Spirit's Eve",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Spirit's Eve",
+    "nameKo": "영령의 전야제",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "746",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "270",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "767",
+            "quantity": 10,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 3,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "완벽한 아침",
+      "nameEn": "Complete Breakfast",
+      "quantity": 5
+    },
+    "gameBundleId": "Spirit's Eve",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:19",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  },
+  {
+    "id": "remixed:Bulletin Board/Winter Star",
+    "gameId": null,
+    "variant": "remixed",
+    "room": "Bulletin Board",
+    "nameEn": "Winter Star",
+    "nameKo": "겨울 별",
+    "slots": [
+      {
+        "options": [
+          {
+            "itemId": "283",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "604",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "239",
+            "quantity": 1,
+            "quality": 0
+          }
+        ]
+      },
+      {
+        "options": [
+          {
+            "itemId": "Powdermelon",
+            "quantity": 5,
+            "quality": 0
+          }
+        ]
+      }
+    ],
+    "requiredSlots": 2,
+    "randomPick": null,
+    "money": null,
+    "reward": {
+      "nameKo": "미스테리 박스",
+      "nameEn": "Mystery Box",
+      "quantity": 3
+    },
+    "gameBundleId": "Winter Star",
+    "slotIndex": null,
+    "sprite": "LooseSprites\\BundleSprites:20",
+    "wiki": "https://ko.stardewvalleywiki.com/리믹스_꾸러미"
+  }
+]

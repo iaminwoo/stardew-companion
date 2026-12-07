@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net6.0</TargetFramework><AssemblyName>StardewModdingAPI</AssemblyName><AssemblyVersion>4.5.2.0</AssemblyVersion></PropertyGroup></Project>

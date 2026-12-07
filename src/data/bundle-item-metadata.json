@@ -1,0 +1,1046 @@
+{
+  "16": {
+    "qualifiedId": "(O)16",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/90/Wild_Horseradish.png"
+  },
+  "18": {
+    "qualifiedId": "(O)18",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Daffodil.png"
+  },
+  "20": {
+    "qualifiedId": "(O)20",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/57/Leek.png"
+  },
+  "22": {
+    "qualifiedId": "(O)22",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Dandelion.png"
+  },
+  "24": {
+    "qualifiedId": "(O)24",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Parsnip.png"
+  },
+  "60": {
+    "qualifiedId": "(O)60",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Emerald.png"
+  },
+  "62": {
+    "qualifiedId": "(O)62",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a2/Aquamarine.png"
+  },
+  "64": {
+    "qualifiedId": "(O)64",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a9/Ruby.png"
+  },
+  "66": {
+    "qualifiedId": "(O)66",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Amethyst.png"
+  },
+  "68": {
+    "qualifiedId": "(O)68",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Topaz.png"
+  },
+  "72": {
+    "qualifiedId": "(O)72",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/ea/Diamond.png"
+  },
+  "74": {
+    "qualifiedId": "(O)74",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Prismatic_Shard.png"
+  },
+  "78": {
+    "qualifiedId": "(O)78",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Cave_Carrot.png"
+  },
+  "80": {
+    "qualifiedId": "(O)80",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Quartz.png"
+  },
+  "82": {
+    "qualifiedId": "(O)82",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/5b/Fire_Quartz.png"
+  },
+  "84": {
+    "qualifiedId": "(O)84",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Frozen_Tear.png"
+  },
+  "86": {
+    "qualifiedId": "(O)86",
+    "acceptedCategory": null,
+    "categoryCode": -2,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/74/Earth_Crystal.png"
+  },
+  "88": {
+    "qualifiedId": "(O)88",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Coconut.png"
+  },
+  "90": {
+    "qualifiedId": "(O)90",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/32/Cactus_Fruit.png"
+  },
+  "92": {
+    "qualifiedId": "(O)92",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Sap.png"
+  },
+  "103": {
+    "qualifiedId": "(O)103",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c0/Ancient_Doll.png"
+  },
+  "128": {
+    "qualifiedId": "(O)128",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/ba/Pufferfish.png"
+  },
+  "130": {
+    "qualifiedId": "(O)130",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c5/Tuna.png"
+  },
+  "131": {
+    "qualifiedId": "(O)131",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/04/Sardine.png"
+  },
+  "132": {
+    "qualifiedId": "(O)132",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/82/Bream.png"
+  },
+  "136": {
+    "qualifiedId": "(O)136",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Largemouth_Bass.png"
+  },
+  "140": {
+    "qualifiedId": "(O)140",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Walleye.png"
+  },
+  "142": {
+    "qualifiedId": "(O)142",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a8/Carp.png"
+  },
+  "143": {
+    "qualifiedId": "(O)143",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/99/Catfish.png"
+  },
+  "145": {
+    "qualifiedId": "(O)145",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Sunfish.png"
+  },
+  "148": {
+    "qualifiedId": "(O)148",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Eel.png"
+  },
+  "149": {
+    "qualifiedId": "(O)149",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/5a/Octopus.png"
+  },
+  "150": {
+    "qualifiedId": "(O)150",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/d3/Red_Snapper.png"
+  },
+  "156": {
+    "qualifiedId": "(O)156",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/72/Ghostfish.png"
+  },
+  "157": {
+    "qualifiedId": "(O)157",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f7/White_Algae.png"
+  },
+  "162": {
+    "qualifiedId": "(O)162",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/12/Lava_Eel.png"
+  },
+  "164": {
+    "qualifiedId": "(O)164",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/bb/Sandfish.png"
+  },
+  "165": {
+    "qualifiedId": "(O)165",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/76/Scorpion_Carp.png"
+  },
+  "174": {
+    "qualifiedId": "(O)174",
+    "acceptedCategory": null,
+    "categoryCode": -5,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Large_Egg.png"
+  },
+  "178": {
+    "qualifiedId": "(O)178",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Hay.png"
+  },
+  "182": {
+    "qualifiedId": "(O)182",
+    "acceptedCategory": null,
+    "categoryCode": -5,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Large_Brown_Egg.png"
+  },
+  "186": {
+    "qualifiedId": "(O)186",
+    "acceptedCategory": null,
+    "categoryCode": -6,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/67/Large_Milk.png"
+  },
+  "188": {
+    "qualifiedId": "(O)188",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Green_Bean.png"
+  },
+  "190": {
+    "qualifiedId": "(O)190",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Cauliflower.png"
+  },
+  "192": {
+    "qualifiedId": "(O)192",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Potato.png"
+  },
+  "194": {
+    "qualifiedId": "(O)194",
+    "acceptedCategory": null,
+    "categoryCode": -7,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/18/Fried_Egg.png"
+  },
+  "223": {
+    "qualifiedId": "(O)223",
+    "acceptedCategory": null,
+    "categoryCode": -7,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/70/Cookie.png"
+  },
+  "228": {
+    "qualifiedId": "(O)228",
+    "acceptedCategory": null,
+    "categoryCode": -7,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/b6/Maki_Roll.png"
+  },
+  "233": {
+    "qualifiedId": "(O)233",
+    "acceptedCategory": null,
+    "categoryCode": -7,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/5d/Ice_Cream.png"
+  },
+  "239": {
+    "qualifiedId": "(O)239",
+    "acceptedCategory": null,
+    "categoryCode": -7,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/9a/Stuffing.png"
+  },
+  "246": {
+    "qualifiedId": "(O)246",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2c/Wheat_Flour.png"
+  },
+  "250": {
+    "qualifiedId": "(O)250",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/d1/Kale.png"
+  },
+  "254": {
+    "qualifiedId": "(O)254",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/19/Melon.png"
+  },
+  "256": {
+    "qualifiedId": "(O)256",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/9d/Tomato.png"
+  },
+  "257": {
+    "qualifiedId": "(O)257",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/b1/Morel.png"
+  },
+  "258": {
+    "qualifiedId": "(O)258",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/9e/Blueberry.png"
+  },
+  "259": {
+    "qualifiedId": "(O)259",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/48/Fiddlehead_Fern.png"
+  },
+  "260": {
+    "qualifiedId": "(O)260",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Hot_Pepper.png"
+  },
+  "262": {
+    "qualifiedId": "(O)262",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Wheat.png"
+  },
+  "266": {
+    "qualifiedId": "(O)266",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2d/Red_Cabbage.png"
+  },
+  "268": {
+    "qualifiedId": "(O)268",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Starfruit.png"
+  },
+  "270": {
+    "qualifiedId": "(O)270",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f8/Corn.png"
+  },
+  "272": {
+    "qualifiedId": "(O)272",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Eggplant.png"
+  },
+  "276": {
+    "qualifiedId": "(O)276",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Pumpkin.png"
+  },
+  "280": {
+    "qualifiedId": "(O)280",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/52/Yam.png"
+  },
+  "283": {
+    "qualifiedId": "(O)283",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/b8/Holly.png"
+  },
+  "284": {
+    "qualifiedId": "(O)284",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Beet.png"
+  },
+  "296": {
+    "qualifiedId": "(O)296",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Salmonberry.png"
+  },
+  "300": {
+    "qualifiedId": "(O)300",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f6/Amaranth.png"
+  },
+  "303": {
+    "qualifiedId": "(O)303",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/78/Pale_Ale.png"
+  },
+  "304": {
+    "qualifiedId": "(O)304",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/59/Hops.png"
+  },
+  "309": {
+    "qualifiedId": "(O)309",
+    "acceptedCategory": null,
+    "categoryCode": -74,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/cd/Acorn.png"
+  },
+  "310": {
+    "qualifiedId": "(O)310",
+    "acceptedCategory": null,
+    "categoryCode": -74,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/36/Maple_Seed.png"
+  },
+  "334": {
+    "qualifiedId": "(O)334",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Copper_Bar.png"
+  },
+  "335": {
+    "qualifiedId": "(O)335",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/6c/Iron_Bar.png"
+  },
+  "336": {
+    "qualifiedId": "(O)336",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/4e/Gold_Bar.png"
+  },
+  "337": {
+    "qualifiedId": "(O)337",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c4/Iridium_Bar.png"
+  },
+  "338": {
+    "qualifiedId": "(O)338",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/98/Refined_Quartz.png"
+  },
+  "340": {
+    "qualifiedId": "(O)340",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Honey.png"
+  },
+  "344": {
+    "qualifiedId": "(O)344",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/05/Jelly.png"
+  },
+  "348": {
+    "qualifiedId": "(O)348",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/69/Wine.png"
+  },
+  "350": {
+    "qualifiedId": "(O)350",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Juice.png"
+  },
+  "372": {
+    "qualifiedId": "(O)372",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Clam.png"
+  },
+  "376": {
+    "qualifiedId": "(O)376",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/37/Poppy.png"
+  },
+  "386": {
+    "qualifiedId": "(O)386",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/e9/Iridium_Ore.png"
+  },
+  "388": {
+    "qualifiedId": "(O)388",
+    "acceptedCategory": null,
+    "categoryCode": -16,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/df/Wood.png"
+  },
+  "390": {
+    "qualifiedId": "(O)390",
+    "acceptedCategory": null,
+    "categoryCode": -16,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/d4/Stone.png"
+  },
+  "392": {
+    "qualifiedId": "(O)392",
+    "acceptedCategory": null,
+    "categoryCode": -23,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a4/Nautilus_Shell.png"
+  },
+  "396": {
+    "qualifiedId": "(O)396",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c6/Spice_Berry.png"
+  },
+  "397": {
+    "qualifiedId": "(O)397",
+    "acceptedCategory": null,
+    "categoryCode": -23,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/e7/Sea_Urchin.png"
+  },
+  "398": {
+    "qualifiedId": "(O)398",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c2/Grape.png"
+  },
+  "399": {
+    "qualifiedId": "(O)399",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/0c/Spring_Onion.png"
+  },
+  "402": {
+    "qualifiedId": "(O)402",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/d9/Sweet_Pea.png"
+  },
+  "404": {
+    "qualifiedId": "(O)404",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2e/Common_Mushroom.png"
+  },
+  "406": {
+    "qualifiedId": "(O)406",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/3b/Wild_Plum.png"
+  },
+  "408": {
+    "qualifiedId": "(O)408",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Hazelnut.png"
+  },
+  "410": {
+    "qualifiedId": "(O)410",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Blackberry.png"
+  },
+  "412": {
+    "qualifiedId": "(O)412",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/11/Winter_Root.png"
+  },
+  "414": {
+    "qualifiedId": "(O)414",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/16/Crystal_Fruit.png"
+  },
+  "416": {
+    "qualifiedId": "(O)416",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/3f/Snow_Yam.png"
+  },
+  "417": {
+    "qualifiedId": "(O)417",
+    "acceptedCategory": null,
+    "categoryCode": -17,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/88/Sweet_Gem_Berry.png"
+  },
+  "418": {
+    "qualifiedId": "(O)418",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Crocus.png"
+  },
+  "420": {
+    "qualifiedId": "(O)420",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/e1/Red_Mushroom.png"
+  },
+  "421": {
+    "qualifiedId": "(O)421",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/81/Sunflower.png"
+  },
+  "422": {
+    "qualifiedId": "(O)422",
+    "acceptedCategory": null,
+    "categoryCode": -81,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/4b/Purple_Mushroom.png"
+  },
+  "424": {
+    "qualifiedId": "(O)424",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a5/Cheese.png"
+  },
+  "426": {
+    "qualifiedId": "(O)426",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c8/Goat_Cheese.png"
+  },
+  "428": {
+    "qualifiedId": "(O)428",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/51/Cloth.png"
+  },
+  "430": {
+    "qualifiedId": "(O)430",
+    "acceptedCategory": null,
+    "categoryCode": -17,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Truffle.png"
+  },
+  "432": {
+    "qualifiedId": "(O)432",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/3d/Truffle_Oil.png"
+  },
+  "438": {
+    "qualifiedId": "(O)438",
+    "acceptedCategory": null,
+    "categoryCode": -6,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f2/Large_Goat_Milk.png"
+  },
+  "440": {
+    "qualifiedId": "(O)440",
+    "acceptedCategory": null,
+    "categoryCode": -18,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/34/Wool.png"
+  },
+  "442": {
+    "qualifiedId": "(O)442",
+    "acceptedCategory": null,
+    "categoryCode": -5,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/31/Duck_Egg.png"
+  },
+  "444": {
+    "qualifiedId": "(O)444",
+    "acceptedCategory": null,
+    "categoryCode": -18,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f9/Duck_Feather.png"
+  },
+  "445": {
+    "qualifiedId": "(O)445",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/89/Caviar.png"
+  },
+  "446": {
+    "qualifiedId": "(O)446",
+    "acceptedCategory": null,
+    "categoryCode": -18,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/ca/Rabbit%27s_Foot.png"
+  },
+  "447": {
+    "qualifiedId": "(O)447",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/0e/Aged_Roe.png"
+  },
+  "454": {
+    "qualifiedId": "(O)454",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Ancient_Fruit.png"
+  },
+  "459": {
+    "qualifiedId": "(O)459",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/84/Mead.png"
+  },
+  "536": {
+    "qualifiedId": "(O)536",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/bf/Frozen_Geode.png"
+  },
+  "591": {
+    "qualifiedId": "(O)591",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/cf/Tulip.png"
+  },
+  "593": {
+    "qualifiedId": "(O)593",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Summer_Spangle.png"
+  },
+  "595": {
+    "qualifiedId": "(O)595",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/5c/Fairy_Rose.png"
+  },
+  "597": {
+    "qualifiedId": "(O)597",
+    "acceptedCategory": null,
+    "categoryCode": -80,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/2f/Blue_Jazz.png"
+  },
+  "604": {
+    "qualifiedId": "(O)604",
+    "acceptedCategory": null,
+    "categoryCode": -7,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/a0/Plum_Pudding.png"
+  },
+  "613": {
+    "qualifiedId": "(O)613",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/7d/Apple.png"
+  },
+  "614": {
+    "qualifiedId": "(O)614",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/8f/Green_Tea.png"
+  },
+  "634": {
+    "qualifiedId": "(O)634",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/fc/Apricot.png"
+  },
+  "635": {
+    "qualifiedId": "(O)635",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Orange.png"
+  },
+  "636": {
+    "qualifiedId": "(O)636",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/e2/Peach.png"
+  },
+  "637": {
+    "qualifiedId": "(O)637",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/1b/Pomegranate.png"
+  },
+  "638": {
+    "qualifiedId": "(O)638",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/20/Cherry.png"
+  },
+  "698": {
+    "qualifiedId": "(O)698",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/42/Sturgeon.png"
+  },
+  "699": {
+    "qualifiedId": "(O)699",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/0/01/Tiger_Trout.png"
+  },
+  "700": {
+    "qualifiedId": "(O)700",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/db/Bullhead.png"
+  },
+  "701": {
+    "qualifiedId": "(O)701",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/73/Tilapia.png"
+  },
+  "702": {
+    "qualifiedId": "(O)702",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/b/bd/Chub.png"
+  },
+  "706": {
+    "qualifiedId": "(O)706",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/ef/Shad.png"
+  },
+  "709": {
+    "qualifiedId": "(O)709",
+    "acceptedCategory": null,
+    "categoryCode": -16,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/ed/Hardwood.png"
+  },
+  "715": {
+    "qualifiedId": "(O)715",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/9f/Lobster.png"
+  },
+  "716": {
+    "qualifiedId": "(O)716",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/53/Crayfish.png"
+  },
+  "717": {
+    "qualifiedId": "(O)717",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/63/Crab.png"
+  },
+  "718": {
+    "qualifiedId": "(O)718",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Cockle.png"
+  },
+  "719": {
+    "qualifiedId": "(O)719",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Mussel.png"
+  },
+  "720": {
+    "qualifiedId": "(O)720",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/91/Shrimp.png"
+  },
+  "721": {
+    "qualifiedId": "(O)721",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/d/d2/Snail.png"
+  },
+  "722": {
+    "qualifiedId": "(O)722",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/1d/Periwinkle.png"
+  },
+  "723": {
+    "qualifiedId": "(O)723",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/54/Oyster.png"
+  },
+  "724": {
+    "qualifiedId": "(O)724",
+    "acceptedCategory": null,
+    "categoryCode": -27,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/6a/Maple_Syrup.png"
+  },
+  "725": {
+    "qualifiedId": "(O)725",
+    "acceptedCategory": null,
+    "categoryCode": -27,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/40/Oak_Resin.png"
+  },
+  "726": {
+    "qualifiedId": "(O)726",
+    "acceptedCategory": null,
+    "categoryCode": -27,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/ce/Pine_Tar.png"
+  },
+  "734": {
+    "qualifiedId": "(O)734",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Woodskip.png"
+  },
+  "746": {
+    "qualifiedId": "(O)746",
+    "acceptedCategory": null,
+    "categoryCode": -8,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/17/Jack-O-Lantern.png"
+  },
+  "766": {
+    "qualifiedId": "(O)766",
+    "acceptedCategory": null,
+    "categoryCode": -28,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/38/Slime.png"
+  },
+  "767": {
+    "qualifiedId": "(O)767",
+    "acceptedCategory": null,
+    "categoryCode": -28,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/3/35/Bat_Wing.png"
+  },
+  "768": {
+    "qualifiedId": "(O)768",
+    "acceptedCategory": null,
+    "categoryCode": -28,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f4/Solar_Essence.png"
+  },
+  "769": {
+    "qualifiedId": "(O)769",
+    "acceptedCategory": null,
+    "categoryCode": -28,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/1/1f/Void_Essence.png"
+  },
+  "771": {
+    "qualifiedId": "(O)771",
+    "acceptedCategory": null,
+    "categoryCode": -16,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/45/Fiber.png"
+  },
+  "787": {
+    "qualifiedId": "(O)787",
+    "acceptedCategory": null,
+    "categoryCode": -16,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/25/Battery_Pack.png"
+  },
+  "795": {
+    "qualifiedId": "(O)795",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/ad/Void_Salmon.png"
+  },
+  "800": {
+    "qualifiedId": "(O)800",
+    "acceptedCategory": null,
+    "categoryCode": -4,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/7/7f/Blobfish.png"
+  },
+  "807": {
+    "qualifiedId": "(O)807",
+    "acceptedCategory": null,
+    "categoryCode": -26,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Dinosaur_Mayonnaise.png"
+  },
+  "812": {
+    "qualifiedId": "(O)812",
+    "acceptedCategory": null,
+    "categoryCode": -23,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/5/56/Roe.png"
+  },
+  "814": {
+    "qualifiedId": "(O)814",
+    "acceptedCategory": null,
+    "categoryCode": -23,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/ac/Squid_Ink.png"
+  },
+  "881": {
+    "qualifiedId": "(O)881",
+    "acceptedCategory": null,
+    "categoryCode": -15,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/97/Bone_Fragment.png"
+  },
+  "Broccoli": {
+    "qualifiedId": "(O)Broccoli",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/f/f1/Broccoli.png"
+  },
+  "Carrot": {
+    "qualifiedId": "(O)Carrot",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/c/c3/Carrot.png"
+  },
+  "Moss": {
+    "qualifiedId": "(O)Moss",
+    "acceptedCategory": null,
+    "categoryCode": -16,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/6/64/Moss.png"
+  },
+  "MysteryBox": {
+    "qualifiedId": "(O)MysteryBox",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/8/87/Mystery_Box.png"
+  },
+  "Powdermelon": {
+    "qualifiedId": "(O)Powdermelon",
+    "acceptedCategory": null,
+    "categoryCode": -79,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/a/aa/Powdermelon.png"
+  },
+  "PrizeTicket": {
+    "qualifiedId": "(O)PrizeTicket",
+    "acceptedCategory": null,
+    "categoryCode": 0,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/e/ec/Prize_Ticket.png"
+  },
+  "SummerSquash": {
+    "qualifiedId": "(O)SummerSquash",
+    "acceptedCategory": null,
+    "categoryCode": -75,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/4/43/Summer_Squash.png"
+  },
+  "category:-5": {
+    "qualifiedId": null,
+    "acceptedCategory": -5,
+    "categoryCode": -5,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/2/26/Egg.png"
+  },
+  "category:-6": {
+    "qualifiedId": null,
+    "acceptedCategory": -6,
+    "categoryCode": -6,
+    "imageSource": "https://stardewvalleywiki.com/mediawiki/images/en/9/92/Milk.png"
+  }
+}

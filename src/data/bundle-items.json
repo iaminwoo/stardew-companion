@@ -1,0 +1,3506 @@
+{
+  "16": {
+    "id": "16",
+    "name": "야생 고추냉이",
+    "category": "채집물",
+    "image": "/images/bundles/16.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%95%BC%EC%83%9D_%EA%B3%A0%EC%B6%94%EB%83%89%EC%9D%B4"
+  },
+  "18": {
+    "id": "18",
+    "name": "수선화",
+    "category": "채집물",
+    "image": "/images/bundles/18.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "버스 정류장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%88%98%EC%84%A0%ED%99%94"
+  },
+  "20": {
+    "id": "20",
+    "name": "리크",
+    "category": "채집물",
+    "image": "/images/bundles/20.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A6%AC%ED%81%AC"
+  },
+  "22": {
+    "id": "22",
+    "name": "민들레",
+    "category": "채집물",
+    "image": "/images/bundles/22.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%AF%BC%EB%93%A4%EB%A0%88"
+  },
+  "24": {
+    "id": "24",
+    "name": "파스닙",
+    "category": "채소",
+    "image": "/images/bundles/24.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 4,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8C%8C%EC%8A%A4%EB%8B%99"
+  },
+  "60": {
+    "id": "60",
+    "name": "에메랄드",
+    "category": "보석",
+    "image": "/images/bundles/60.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%97%90%EB%A9%94%EB%9E%84%EB%93%9C"
+  },
+  "62": {
+    "id": "62",
+    "name": "아쿠아마린",
+    "category": "보석",
+    "image": "/images/bundles/62.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%95%84%EC%BF%A0%EC%95%84%EB%A7%88%EB%A6%B0"
+  },
+  "64": {
+    "id": "64",
+    "name": "루비",
+    "category": "보석",
+    "image": "/images/bundles/64.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A3%A8%EB%B9%84"
+  },
+  "66": {
+    "id": "66",
+    "name": "자수정",
+    "category": "보석",
+    "image": "/images/bundles/66.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9E%90%EC%88%98%EC%A0%95"
+  },
+  "68": {
+    "id": "68",
+    "name": "토파즈",
+    "category": "보석",
+    "image": "/images/bundles/68.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%86%A0%ED%8C%8C%EC%A6%88"
+  },
+  "72": {
+    "id": "72",
+    "name": "다이아몬드",
+    "category": "보석",
+    "image": "/images/bundles/72.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8B%A4%EC%9D%B4%EC%95%84%EB%AA%AC%EB%93%9C"
+  },
+  "74": {
+    "id": "74",
+    "name": "무지갯빛 파편",
+    "category": "보석",
+    "image": "/images/bundles/74.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해골 동굴"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%AC%B4%EC%A7%80%EA%B0%AF%EB%B9%9B_%ED%8C%8C%ED%8E%B8"
+  },
+  "78": {
+    "id": "78",
+    "name": "동굴 당근",
+    "category": "채집물",
+    "image": "/images/bundles/78.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8F%99%EA%B5%B4_%EB%8B%B9%EA%B7%BC"
+  },
+  "80": {
+    "id": "80",
+    "name": "석영",
+    "category": "보석",
+    "image": "/images/bundles/80.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%84%9D%EC%98%81"
+  },
+  "82": {
+    "id": "82",
+    "name": "불의 석영",
+    "category": "보석",
+    "image": "/images/bundles/82.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산 80층 이상"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B6%88%EC%9D%98_%EC%84%9D%EC%98%81"
+  },
+  "84": {
+    "id": "84",
+    "name": "얼어붙은 눈물",
+    "category": "보석",
+    "image": "/images/bundles/84.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산 40~79층"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80_%EB%88%88%EB%AC%BC"
+  },
+  "86": {
+    "id": "86",
+    "name": "땅의 수정",
+    "category": "보석",
+    "image": "/images/bundles/86.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산 1~39층"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%95%85%EC%9D%98_%EC%88%98%EC%A0%95"
+  },
+  "88": {
+    "id": "88",
+    "name": "코코넛",
+    "category": "과일",
+    "image": "/images/bundles/88.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "칼리코 사막"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%BD%94%EC%BD%94%EB%84%9B"
+  },
+  "90": {
+    "id": "90",
+    "name": "선인장 열매",
+    "category": "과일",
+    "image": "/images/bundles/90.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "칼리코 사막"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%84%A0%EC%9D%B8%EC%9E%A5_%EC%97%B4%EB%A7%A4"
+  },
+  "92": {
+    "id": "92",
+    "name": "수액",
+    "category": "채집물",
+    "image": "/images/bundles/92.png",
+    "method": "벌목",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%88%98%EC%95%A1"
+  },
+  "103": {
+    "id": "103",
+    "name": "고대 인형",
+    "category": "기타",
+    "image": "/images/bundles/103.png",
+    "method": "유물 발굴",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "마을"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%A0%EB%8C%80_%EC%9D%B8%ED%98%95"
+  },
+  "128": {
+    "id": "128",
+    "name": "복어",
+    "category": "생선",
+    "image": "/images/bundles/128.png",
+    "method": "낚시",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      1200,
+      1600
+    ],
+    "weather": [
+      "sunny"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B3%B5%EC%96%B4"
+  },
+  "130": {
+    "id": "130",
+    "name": "참치",
+    "category": "생선",
+    "image": "/images/bundles/130.png",
+    "method": "낚시",
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B0%B8%EC%B9%98"
+  },
+  "131": {
+    "id": "131",
+    "name": "정어리",
+    "category": "생선",
+    "image": "/images/bundles/131.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%A0%95%EC%96%B4%EB%A6%AC"
+  },
+  "132": {
+    "id": "132",
+    "name": "도미",
+    "category": "생선",
+    "image": "/images/bundles/132.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "강"
+    ],
+    "timeRange": [
+      1800,
+      2600
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8F%84%EB%AF%B8"
+  },
+  "136": {
+    "id": "136",
+    "name": "큰입우럭",
+    "category": "생선",
+    "image": "/images/bundles/136.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "산의 호수"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%81%B0%EC%9E%85%EC%9A%B0%EB%9F%AD"
+  },
+  "140": {
+    "id": "140",
+    "name": "월아이",
+    "category": "생선",
+    "image": "/images/bundles/140.png",
+    "method": "낚시",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "강",
+      "산의 호수",
+      "숲 연못"
+    ],
+    "timeRange": [
+      1200,
+      2600
+    ],
+    "weather": [
+      "rain",
+      "storm"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9B%94%EC%95%84%EC%9D%B4"
+  },
+  "142": {
+    "id": "142",
+    "name": "잉어",
+    "category": "생선",
+    "image": "/images/bundles/142.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "산의 호수"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9E%89%EC%96%B4"
+  },
+  "143": {
+    "id": "143",
+    "name": "메기",
+    "category": "생선",
+    "image": "/images/bundles/143.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "locations": [
+      "강"
+    ],
+    "timeRange": [
+      600,
+      2400
+    ],
+    "weather": [
+      "rain",
+      "storm"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A9%94%EA%B8%B0"
+  },
+  "145": {
+    "id": "145",
+    "name": "선피쉬",
+    "category": "생선",
+    "image": "/images/bundles/145.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "locations": [
+      "강"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [
+      "sunny",
+      "springWind"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/선피쉬"
+  },
+  "148": {
+    "id": "148",
+    "name": "장어",
+    "category": "생선",
+    "image": "/images/bundles/148.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "fall"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      1600,
+      2600
+    ],
+    "weather": [
+      "rain",
+      "storm"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9E%A5%EC%96%B4"
+  },
+  "149": {
+    "id": "149",
+    "name": "문어",
+    "category": "생선",
+    "image": "/images/bundles/149.png",
+    "method": "낚시",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      600,
+      1300
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%AC%B8%EC%96%B4"
+  },
+  "150": {
+    "id": "150",
+    "name": "붉은 퉁돔",
+    "category": "생선",
+    "image": "/images/bundles/150.png",
+    "method": "낚시",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [
+      "rain",
+      "storm"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B6%89%EC%9D%80_%ED%89%81%EB%8F%94"
+  },
+  "156": {
+    "id": "156",
+    "name": "귀신물고기",
+    "category": "생선",
+    "image": "/images/bundles/156.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산 20층",
+      "광산 60층"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B7%80%EC%8B%A0%EB%AC%BC%EA%B3%A0%EA%B8%B0"
+  },
+  "157": {
+    "id": "157",
+    "name": "흰 조류",
+    "category": "기타",
+    "image": "/images/bundles/157.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산",
+      "하수도"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%9D%B0_%EC%A1%B0%EB%A5%98"
+  },
+  "162": {
+    "id": "162",
+    "name": "용암 장어",
+    "category": "생선",
+    "image": "/images/bundles/162.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산 100층"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9A%A9%EC%95%94_%EC%9E%A5%EC%96%B4"
+  },
+  "164": {
+    "id": "164",
+    "name": "도루묵",
+    "category": "생선",
+    "image": "/images/bundles/164.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "칼리코 사막"
+    ],
+    "timeRange": [
+      600,
+      2000
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8F%84%EB%A3%A8%EB%AC%B5"
+  },
+  "165": {
+    "id": "165",
+    "name": "전갈 잉어",
+    "category": "생선",
+    "image": "/images/bundles/165.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "칼리코 사막"
+    ],
+    "timeRange": [
+      600,
+      2000
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%A0%84%EA%B0%88_%EC%9E%89%EC%96%B4"
+  },
+  "174": {
+    "id": "174",
+    "name": "큰 달걀",
+    "category": "달걀",
+    "image": "/images/bundles/174.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%81%B0_%EB%8B%AC%EA%B1%80"
+  },
+  "178": {
+    "id": "178",
+    "name": "건초",
+    "category": "기타",
+    "image": "/images/bundles/178.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B1%B4%EC%B4%88"
+  },
+  "182": {
+    "id": "182",
+    "name": "큰 달걀",
+    "category": "달걀",
+    "image": "/images/bundles/182.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%81%B0_%EB%8B%AC%EA%B1%80"
+  },
+  "186": {
+    "id": "186",
+    "name": "큰 우유",
+    "category": "우유",
+    "image": "/images/bundles/186.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%81%B0_%EC%9A%B0%EC%9C%A0"
+  },
+  "188": {
+    "id": "188",
+    "name": "완두콩",
+    "category": "채소",
+    "image": "/images/bundles/188.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 10,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%99%84%EB%91%90%EC%BD%A9"
+  },
+  "190": {
+    "id": "190",
+    "name": "콜리플라워",
+    "category": "채소",
+    "image": "/images/bundles/190.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 12,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%BD%9C%EB%A6%AC%ED%94%8C%EB%9D%BC%EC%9B%8C"
+  },
+  "192": {
+    "id": "192",
+    "name": "감자",
+    "category": "채소",
+    "image": "/images/bundles/192.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B0%90%EC%9E%90"
+  },
+  "194": {
+    "id": "194",
+    "name": "계란 프라이",
+    "category": "요리",
+    "image": "/images/bundles/194.png",
+    "method": "요리",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%84%EB%9E%80_%ED%94%84%EB%9D%BC%EC%9D%B4"
+  },
+  "223": {
+    "id": "223",
+    "name": "쿠키",
+    "category": "요리",
+    "image": "/images/bundles/223.png",
+    "method": "요리",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%BF%A0%ED%82%A4"
+  },
+  "228": {
+    "id": "228",
+    "name": "마키 롤",
+    "category": "요리",
+    "image": "/images/bundles/228.png",
+    "method": "요리",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A7%88%ED%82%A4_%EB%A1%A4"
+  },
+  "233": {
+    "id": "233",
+    "name": "아이스크림",
+    "category": "요리",
+    "image": "/images/bundles/233.png",
+    "method": "요리",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC"
+  },
+  "239": {
+    "id": "239",
+    "name": "요리용 속",
+    "category": "요리",
+    "image": "/images/bundles/239.png",
+    "method": "요리",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9A%94%EB%A6%AC%EC%9A%A9_%EC%86%8D"
+  },
+  "246": {
+    "id": "246",
+    "name": "밀가루",
+    "category": "기타",
+    "image": "/images/bundles/246.png",
+    "method": "구매",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "피에르네 잡화점"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B0%80%EA%B0%80%EB%A3%A8"
+  },
+  "250": {
+    "id": "250",
+    "name": "케일",
+    "category": "채소",
+    "image": "/images/bundles/250.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%BC%80%EC%9D%BC"
+  },
+  "254": {
+    "id": "254",
+    "name": "멜론",
+    "category": "과일",
+    "image": "/images/bundles/254.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 12,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A9%9C%EB%A1%A0"
+  },
+  "256": {
+    "id": "256",
+    "name": "토마토",
+    "category": "채소",
+    "image": "/images/bundles/256.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 11,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%86%A0%EB%A7%88%ED%86%A0"
+  },
+  "257": {
+    "id": "257",
+    "name": "곰보버섯",
+    "category": "채집물",
+    "image": "/images/bundles/257.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "비밀의 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%B0%EB%B3%B4%EB%B2%84%EC%84%AF"
+  },
+  "258": {
+    "id": "258",
+    "name": "블루베리",
+    "category": "과일",
+    "image": "/images/bundles/258.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 13,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B8%94%EB%A3%A8%EB%B2%A0%EB%A6%AC"
+  },
+  "259": {
+    "id": "259",
+    "name": "청나래고사리",
+    "category": "채소",
+    "image": "/images/bundles/259.png",
+    "method": "채집",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "비밀의 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B2%AD%EB%82%98%EB%9E%98%EA%B3%A0%EC%82%AC%EB%A6%AC"
+  },
+  "260": {
+    "id": "260",
+    "name": "매운 고추",
+    "category": "과일",
+    "image": "/images/bundles/260.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 5,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A7%A4%EC%9A%B4_%EA%B3%A0%EC%B6%94"
+  },
+  "262": {
+    "id": "262",
+    "name": "밀",
+    "category": "채소",
+    "image": "/images/bundles/262.png",
+    "method": "재배",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 4,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B0%80"
+  },
+  "266": {
+    "id": "266",
+    "name": "붉은 양배추",
+    "category": "채소",
+    "image": "/images/bundles/266.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 9,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B6%89%EC%9D%80_%EC%96%91%EB%B0%B0%EC%B6%94"
+  },
+  "268": {
+    "id": "268",
+    "name": "스타프루트",
+    "category": "과일",
+    "image": "/images/bundles/268.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 13,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%8A%A4%ED%83%80%ED%94%84%EB%A3%A8%ED%8A%B8"
+  },
+  "270": {
+    "id": "270",
+    "name": "옥수수",
+    "category": "채소",
+    "image": "/images/bundles/270.png",
+    "method": "재배",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 14,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%98%A5%EC%88%98%EC%88%98"
+  },
+  "272": {
+    "id": "272",
+    "name": "가지",
+    "category": "채소",
+    "image": "/images/bundles/272.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 5,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B0%80%EC%A7%80"
+  },
+  "276": {
+    "id": "276",
+    "name": "호박",
+    "category": "채소",
+    "image": "/images/bundles/276.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 13,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%98%B8%EB%B0%95"
+  },
+  "280": {
+    "id": "280",
+    "name": "참마",
+    "category": "채소",
+    "image": "/images/bundles/280.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 10,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B0%B8%EB%A7%88"
+  },
+  "283": {
+    "id": "283",
+    "name": "호랑가시나무 열매",
+    "category": "채집물",
+    "image": "/images/bundles/283.png",
+    "method": "채집",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%98%B8%EB%9E%91%EA%B0%80%EC%8B%9C%EB%82%98%EB%AC%B4_%EC%97%B4%EB%A7%A4"
+  },
+  "284": {
+    "id": "284",
+    "name": "사탕무",
+    "category": "채소",
+    "image": "/images/bundles/284.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%82%AC%ED%83%95%EB%AC%B4"
+  },
+  "296": {
+    "id": "296",
+    "name": "새먼베리",
+    "category": "과일",
+    "image": "/images/bundles/296.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%83%88%EB%A8%BC%EB%B2%A0%EB%A6%AC"
+  },
+  "300": {
+    "id": "300",
+    "name": "아마란스",
+    "category": "채소",
+    "image": "/images/bundles/300.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 7,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%95%84%EB%A7%88%EB%9E%80%EC%8A%A4"
+  },
+  "303": {
+    "id": "303",
+    "name": "페일 에일",
+    "category": "장인 생산품",
+    "image": "/images/bundles/303.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 2250,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8E%98%EC%9D%BC_%EC%97%90%EC%9D%BC"
+  },
+  "304": {
+    "id": "304",
+    "name": "홉",
+    "category": "채소",
+    "image": "/images/bundles/304.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 11,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%99%89"
+  },
+  "309": {
+    "id": "309",
+    "name": "도토리",
+    "category": "씨앗",
+    "image": "/images/bundles/309.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8F%84%ED%86%A0%EB%A6%AC"
+  },
+  "310": {
+    "id": "310",
+    "name": "단풍 씨앗",
+    "category": "씨앗",
+    "image": "/images/bundles/310.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8B%A8%ED%92%8D_%EC%94%A8%EC%95%97"
+  },
+  "334": {
+    "id": "334",
+    "name": "구리 주괴",
+    "category": "자원",
+    "image": "/images/bundles/334.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 30,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B5%AC%EB%A6%AC_%EC%A3%BC%EA%B4%B4"
+  },
+  "335": {
+    "id": "335",
+    "name": "철 주괴",
+    "category": "자원",
+    "image": "/images/bundles/335.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 2,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B2%A0_%EC%A3%BC%EA%B4%B4"
+  },
+  "336": {
+    "id": "336",
+    "name": "금 주괴",
+    "category": "자원",
+    "image": "/images/bundles/336.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 5,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B8%88_%EC%A3%BC%EA%B4%B4"
+  },
+  "337": {
+    "id": "337",
+    "name": "이리듐 주괴",
+    "category": "자원",
+    "image": "/images/bundles/337.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 8,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9D%B4%EB%A6%AC%EB%93%90_%EC%A3%BC%EA%B4%B4"
+  },
+  "338": {
+    "id": "338",
+    "name": "정제된 석영",
+    "category": "자원",
+    "image": "/images/bundles/338.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 90,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%A0%95%EC%A0%9C%EB%90%9C_%EC%84%9D%EC%98%81"
+  },
+  "340": {
+    "id": "340",
+    "name": "벌꿀",
+    "category": "장인 생산품",
+    "image": "/images/bundles/340.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 4,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B2%8C%EA%BF%80"
+  },
+  "344": {
+    "id": "344",
+    "name": "젤리",
+    "category": "장인 생산품",
+    "image": "/images/bundles/344.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 4000,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/절임통"
+  },
+  "348": {
+    "id": "348",
+    "name": "와인",
+    "category": "장인 생산품",
+    "image": "/images/bundles/348.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 10000,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%99%80%EC%9D%B8"
+  },
+  "350": {
+    "id": "350",
+    "name": "주스",
+    "category": "장인 생산품",
+    "image": "/images/bundles/350.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6000,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%A3%BC%EC%8A%A4"
+  },
+  "372": {
+    "id": "372",
+    "name": "조개",
+    "category": "생선",
+    "image": "/images/bundles/372.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해변"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%A1%B0%EA%B0%9C"
+  },
+  "376": {
+    "id": "376",
+    "name": "양귀비",
+    "category": "꽃",
+    "image": "/images/bundles/376.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 7,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%96%91%EA%B7%80%EB%B9%84"
+  },
+  "386": {
+    "id": "386",
+    "name": "이리듐광석",
+    "category": "자원",
+    "image": "/images/bundles/386.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해골 동굴"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9D%B4%EB%A6%AC%EB%93%90%EA%B4%91%EC%84%9D"
+  },
+  "388": {
+    "id": "388",
+    "name": "나무",
+    "category": "자원",
+    "image": "/images/bundles/388.png",
+    "method": "벌목",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%82%98%EB%AC%B4"
+  },
+  "390": {
+    "id": "390",
+    "name": "돌",
+    "category": "자원",
+    "image": "/images/bundles/390.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8F%8C"
+  },
+  "392": {
+    "id": "392",
+    "name": "앵무조개 껍데기",
+    "category": "기타",
+    "image": "/images/bundles/392.png",
+    "method": "채집",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "해변"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%95%B5%EB%AC%B4%EC%A1%B0%EA%B0%9C_%EA%BB%8D%EB%8D%B0%EA%B8%B0"
+  },
+  "396": {
+    "id": "396",
+    "name": "백량금",
+    "category": "과일",
+    "image": "/images/bundles/396.png",
+    "method": "채집",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B0%B1%EB%9F%89%EA%B8%88"
+  },
+  "397": {
+    "id": "397",
+    "name": "성게",
+    "category": "기타",
+    "image": "/images/bundles/397.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해변"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%84%B1%EA%B2%8C"
+  },
+  "398": {
+    "id": "398",
+    "name": "포도",
+    "category": "과일",
+    "image": "/images/bundles/398.png",
+    "method": "채집",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8F%AC%EB%8F%84"
+  },
+  "399": {
+    "id": "399",
+    "name": "파",
+    "category": "채집물",
+    "image": "/images/bundles/399.png",
+    "method": "채집",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8C%8C"
+  },
+  "402": {
+    "id": "402",
+    "name": "스위트피",
+    "category": "꽃",
+    "image": "/images/bundles/402.png",
+    "method": "채집",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%8A%A4%EC%9C%84%ED%8A%B8%ED%94%BC"
+  },
+  "404": {
+    "id": "404",
+    "name": "흔한 버섯",
+    "category": "채집물",
+    "image": "/images/bundles/404.png",
+    "method": "채집",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%9D%94%ED%95%9C_%EB%B2%84%EC%84%AF"
+  },
+  "406": {
+    "id": "406",
+    "name": "야생 자두",
+    "category": "과일",
+    "image": "/images/bundles/406.png",
+    "method": "채집",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "버스 정류장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%95%BC%EC%83%9D_%EC%9E%90%EB%91%90"
+  },
+  "408": {
+    "id": "408",
+    "name": "헤이즐넛",
+    "category": "채집물",
+    "image": "/images/bundles/408.png",
+    "method": "채집",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "버스 정류장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%97%A4%EC%9D%B4%EC%A6%90%EB%84%9B"
+  },
+  "410": {
+    "id": "410",
+    "name": "블랙베리",
+    "category": "과일",
+    "image": "/images/bundles/410.png",
+    "method": "채집",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B8%94%EB%9E%99%EB%B2%A0%EB%A6%AC"
+  },
+  "412": {
+    "id": "412",
+    "name": "겨울뿌리",
+    "category": "채집물",
+    "image": "/images/bundles/412.png",
+    "method": "채집",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B2%A8%EC%9A%B8%EB%BF%8C%EB%A6%AC"
+  },
+  "414": {
+    "id": "414",
+    "name": "수정 과일",
+    "category": "과일",
+    "image": "/images/bundles/414.png",
+    "method": "채집",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%88%98%EC%A0%95_%EA%B3%BC%EC%9D%BC"
+  },
+  "416": {
+    "id": "416",
+    "name": "눈마",
+    "category": "채집물",
+    "image": "/images/bundles/416.png",
+    "method": "채집",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%88%88%EB%A7%88"
+  },
+  "417": {
+    "id": "417",
+    "name": "달콤보석베리",
+    "category": "기타",
+    "image": "/images/bundles/417.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 24,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8B%AC%EC%BD%A4%EB%B3%B4%EC%84%9D%EB%B2%A0%EB%A6%AC"
+  },
+  "418": {
+    "id": "418",
+    "name": "크로커스",
+    "category": "꽃",
+    "image": "/images/bundles/418.png",
+    "method": "채집",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "잉걸불 수액 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%81%AC%EB%A1%9C%EC%BB%A4%EC%8A%A4"
+  },
+  "420": {
+    "id": "420",
+    "name": "붉은 버섯",
+    "category": "채집물",
+    "image": "/images/bundles/420.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B6%89%EC%9D%80_%EB%B2%84%EC%84%AF"
+  },
+  "421": {
+    "id": "421",
+    "name": "해바라기",
+    "category": "꽃",
+    "image": "/images/bundles/421.png",
+    "method": "재배",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 8,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%95%B4%EB%B0%94%EB%9D%BC%EA%B8%B0"
+  },
+  "422": {
+    "id": "422",
+    "name": "보라색 버섯",
+    "category": "채집물",
+    "image": "/images/bundles/422.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B3%B4%EB%9D%BC%EC%83%89_%EB%B2%84%EC%84%AF"
+  },
+  "424": {
+    "id": "424",
+    "name": "치즈",
+    "category": "장인 생산품",
+    "image": "/images/bundles/424.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 200,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B9%98%EC%A6%88"
+  },
+  "426": {
+    "id": "426",
+    "name": "염소 치즈",
+    "category": "장인 생산품",
+    "image": "/images/bundles/426.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 200,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%97%BC%EC%86%8C_%EC%B9%98%EC%A6%88"
+  },
+  "428": {
+    "id": "428",
+    "name": "옷감",
+    "category": "장인 생산품",
+    "image": "/images/bundles/428.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 4,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%98%B7%EA%B0%90"
+  },
+  "430": {
+    "id": "430",
+    "name": "송로버섯",
+    "category": "기타",
+    "image": "/images/bundles/430.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [
+      "sunny",
+      "springWind",
+      "fallWind"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%86%A1%EB%A1%9C%EB%B2%84%EC%84%AF"
+  },
+  "432": {
+    "id": "432",
+    "name": "송로버섯 오일",
+    "category": "장인 생산품",
+    "image": "/images/bundles/432.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%86%A1%EB%A1%9C%EB%B2%84%EC%84%AF_%EC%98%A4%EC%9D%BC"
+  },
+  "438": {
+    "id": "438",
+    "name": "큰 염소젖",
+    "category": "우유",
+    "image": "/images/bundles/438.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 2,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/큰_염소젖"
+  },
+  "440": {
+    "id": "440",
+    "name": "털",
+    "category": "동물 생산품",
+    "image": "/images/bundles/440.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 3,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%96%91%ED%84%B8"
+  },
+  "442": {
+    "id": "442",
+    "name": "오리알",
+    "category": "달걀",
+    "image": "/images/bundles/442.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 2,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%98%A4%EB%A6%AC%EC%95%8C"
+  },
+  "444": {
+    "id": "444",
+    "name": "오리깃털",
+    "category": "동물 생산품",
+    "image": "/images/bundles/444.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%98%A4%EB%A6%AC%EA%B9%83%ED%84%B8"
+  },
+  "445": {
+    "id": "445",
+    "name": "캐비아",
+    "category": "장인 생산품",
+    "image": "/images/bundles/445.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6000,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%BA%90%EB%B9%84%EC%95%84"
+  },
+  "446": {
+    "id": "446",
+    "name": "토끼발",
+    "category": "동물 생산품",
+    "image": "/images/bundles/446.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%86%A0%EB%81%BC%EB%B0%9C"
+  },
+  "447": {
+    "id": "447",
+    "name": "숙성된 어란",
+    "category": "장인 생산품",
+    "image": "/images/bundles/447.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 4000,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%88%99%EC%84%B1%EB%90%9C_%EC%96%B4%EB%9E%80"
+  },
+  "454": {
+    "id": "454",
+    "name": "고대 과일",
+    "category": "과일",
+    "image": "/images/bundles/454.png",
+    "method": "재배",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%A0%EB%8C%80_%EA%B3%BC%EC%9D%BC"
+  },
+  "459": {
+    "id": "459",
+    "name": "벌꿀 술",
+    "category": "장인 생산품",
+    "image": "/images/bundles/459.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 600,
+      "unit": "minute"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B2%8C%EA%BF%80_%EC%88%A0"
+  },
+  "536": {
+    "id": "536",
+    "name": "얼어붙은 정동석",
+    "category": "기타",
+    "image": "/images/bundles/536.png",
+    "method": "채광",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산 40~79층"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80_%EC%A0%95%EB%8F%99%EC%84%9D"
+  },
+  "591": {
+    "id": "591",
+    "name": "튤립",
+    "category": "꽃",
+    "image": "/images/bundles/591.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8A%A4%EB%A6%BD"
+  },
+  "593": {
+    "id": "593",
+    "name": "여름별꽃",
+    "category": "꽃",
+    "image": "/images/bundles/593.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 8,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%97%AC%EB%A6%84%EB%B3%84%EA%BD%83"
+  },
+  "595": {
+    "id": "595",
+    "name": "요정장미",
+    "category": "꽃",
+    "image": "/images/bundles/595.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 12,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9A%94%EC%A0%95%EC%9E%A5%EB%AF%B8"
+  },
+  "597": {
+    "id": "597",
+    "name": "푸른 재즈",
+    "category": "꽃",
+    "image": "/images/bundles/597.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 7,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%91%B8%EB%A5%B8_%EC%9E%AC%EC%A6%88"
+  },
+  "604": {
+    "id": "604",
+    "name": "자두 푸딩",
+    "category": "요리",
+    "image": "/images/bundles/604.png",
+    "method": "요리",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9E%90%EB%91%90_%ED%91%B8%EB%94%A9"
+  },
+  "613": {
+    "id": "613",
+    "name": "사과",
+    "category": "과일",
+    "image": "/images/bundles/613.png",
+    "method": "과일나무 재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%82%AC%EA%B3%BC"
+  },
+  "614": {
+    "id": "614",
+    "name": "녹차",
+    "category": "장인 생산품",
+    "image": "/images/bundles/614.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 3,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%85%B9%EC%B0%A8"
+  },
+  "634": {
+    "id": "634",
+    "name": "살구",
+    "category": "과일",
+    "image": "/images/bundles/634.png",
+    "method": "과일나무 재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%82%B4%EA%B5%AC"
+  },
+  "635": {
+    "id": "635",
+    "name": "오렌지",
+    "category": "과일",
+    "image": "/images/bundles/635.png",
+    "method": "과일나무 재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%98%A4%EB%A0%8C%EC%A7%80"
+  },
+  "636": {
+    "id": "636",
+    "name": "복숭아",
+    "category": "과일",
+    "image": "/images/bundles/636.png",
+    "method": "과일나무 재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B3%B5%EC%88%AD%EC%95%84"
+  },
+  "637": {
+    "id": "637",
+    "name": "석류",
+    "category": "과일",
+    "image": "/images/bundles/637.png",
+    "method": "과일나무 재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%84%9D%EB%A5%98"
+  },
+  "638": {
+    "id": "638",
+    "name": "체리",
+    "category": "과일",
+    "image": "/images/bundles/638.png",
+    "method": "과일나무 재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 28,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B2%B4%EB%A6%AC"
+  },
+  "698": {
+    "id": "698",
+    "name": "철갑상어",
+    "category": "생선",
+    "image": "/images/bundles/698.png",
+    "method": "낚시",
+    "seasons": [
+      "summer",
+      "winter"
+    ],
+    "locations": [
+      "산의 호수"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B2%A0%EA%B0%91%EC%83%81%EC%96%B4"
+  },
+  "699": {
+    "id": "699",
+    "name": "타이거 송어",
+    "category": "생선",
+    "image": "/images/bundles/699.png",
+    "method": "낚시",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "강"
+    ],
+    "timeRange": [
+      600,
+      1900
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%83%80%EC%9D%B4%EA%B1%B0_%EC%86%A1%EC%96%B4"
+  },
+  "700": {
+    "id": "700",
+    "name": "눈동자개",
+    "category": "생선",
+    "image": "/images/bundles/700.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "산의 호수"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%88%88%EB%8F%99%EC%9E%90%EA%B0%9C"
+  },
+  "701": {
+    "id": "701",
+    "name": "틸라피아",
+    "category": "생선",
+    "image": "/images/bundles/701.png",
+    "method": "낚시",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": [
+      600,
+      1400
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8B%B8%EB%9D%BC%ED%94%BC%EC%95%84"
+  },
+  "702": {
+    "id": "702",
+    "name": "피라미",
+    "category": "생선",
+    "image": "/images/bundles/702.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "산의 호수",
+      "숲의 강"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%94%BC%EB%9D%BC%EB%AF%B8"
+  },
+  "706": {
+    "id": "706",
+    "name": "전어",
+    "category": "생선",
+    "image": "/images/bundles/706.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "강"
+    ],
+    "timeRange": [
+      900,
+      2600
+    ],
+    "weather": [
+      "rain",
+      "storm"
+    ],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%A0%84%EC%96%B4"
+  },
+  "709": {
+    "id": "709",
+    "name": "단단한 나무",
+    "category": "자원",
+    "image": "/images/bundles/709.png",
+    "method": "벌목",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "비밀의 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8B%A8%EB%8B%A8%ED%95%9C_%EB%82%98%EB%AC%B4"
+  },
+  "715": {
+    "id": "715",
+    "name": "바닷가재",
+    "category": "생선",
+    "image": "/images/bundles/715.png",
+    "method": "게잡이 통발",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B0%94%EB%8B%B7%EA%B0%80%EC%9E%AC"
+  },
+  "716": {
+    "id": "716",
+    "name": "민물가재",
+    "category": "생선",
+    "image": "/images/bundles/716.png",
+    "method": "게잡이 통발",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "민물"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%AF%BC%EB%AC%BC%EA%B0%80%EC%9E%AC"
+  },
+  "717": {
+    "id": "717",
+    "name": "게",
+    "category": "생선",
+    "image": "/images/bundles/717.png",
+    "method": "게잡이 통발",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B2%8C"
+  },
+  "718": {
+    "id": "718",
+    "name": "새조개",
+    "category": "생선",
+    "image": "/images/bundles/718.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해변"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%83%88%EC%A1%B0%EA%B0%9C"
+  },
+  "719": {
+    "id": "719",
+    "name": "홍합",
+    "category": "생선",
+    "image": "/images/bundles/719.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해변"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%99%8D%ED%95%A9"
+  },
+  "720": {
+    "id": "720",
+    "name": "새우",
+    "category": "생선",
+    "image": "/images/bundles/720.png",
+    "method": "게잡이 통발",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "바다"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%83%88%EC%9A%B0"
+  },
+  "721": {
+    "id": "721",
+    "name": "달팽이",
+    "category": "생선",
+    "image": "/images/bundles/721.png",
+    "method": "게잡이 통발",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "민물"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8B%AC%ED%8C%BD%EC%9D%B4"
+  },
+  "722": {
+    "id": "722",
+    "name": "충알고둥",
+    "category": "생선",
+    "image": "/images/bundles/722.png",
+    "method": "게잡이 통발",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "민물"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B6%A9%EC%95%8C%EA%B3%A0%EB%91%A5"
+  },
+  "723": {
+    "id": "723",
+    "name": "굴",
+    "category": "생선",
+    "image": "/images/bundles/723.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "해변"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B5%B4"
+  },
+  "724": {
+    "id": "724",
+    "name": "메이플 시럽",
+    "category": "장인 생산품",
+    "image": "/images/bundles/724.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 9,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%A9%94%EC%9D%B4%ED%94%8C_%EC%8B%9C%EB%9F%BD"
+  },
+  "725": {
+    "id": "725",
+    "name": "참나무 수지",
+    "category": "장인 생산품",
+    "image": "/images/bundles/725.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 7,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%B0%B8%EB%82%98%EB%AC%B4_%EC%88%98%EC%A7%80"
+  },
+  "726": {
+    "id": "726",
+    "name": "소나무 타르",
+    "category": "장인 생산품",
+    "image": "/images/bundles/726.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 5,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%86%8C%EB%82%98%EB%AC%B4_%ED%83%80%EB%A5%B4"
+  },
+  "734": {
+    "id": "734",
+    "name": "숲고기",
+    "category": "생선",
+    "image": "/images/bundles/734.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "비밀의 숲"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%88%B2%EA%B3%A0%EA%B8%B0"
+  },
+  "746": {
+    "id": "746",
+    "name": "호박등",
+    "category": "제작품",
+    "image": "/images/bundles/746.png",
+    "method": "제작",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%98%B8%EB%B0%95%EB%93%B1"
+  },
+  "766": {
+    "id": "766",
+    "name": "슬라임",
+    "category": "몬스터 전리품",
+    "image": "/images/bundles/766.png",
+    "method": "몬스터 드랍",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%8A%AC%EB%9D%BC%EC%9E%84"
+  },
+  "767": {
+    "id": "767",
+    "name": "박쥐 날개",
+    "category": "몬스터 전리품",
+    "image": "/images/bundles/767.png",
+    "method": "몬스터 드랍",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B0%95%EC%A5%90_%EB%82%A0%EA%B0%9C"
+  },
+  "768": {
+    "id": "768",
+    "name": "태양 정수",
+    "category": "몬스터 전리품",
+    "image": "/images/bundles/768.png",
+    "method": "몬스터 드랍",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%83%9C%EC%96%91_%EC%A0%95%EC%88%98"
+  },
+  "769": {
+    "id": "769",
+    "name": "공허 정수",
+    "category": "몬스터 전리품",
+    "image": "/images/bundles/769.png",
+    "method": "몬스터 드랍",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%B5%ED%97%88_%EC%A0%95%EC%88%98"
+  },
+  "771": {
+    "id": "771",
+    "name": "섬유",
+    "category": "자원",
+    "image": "/images/bundles/771.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%84%AC%EC%9C%A0"
+  },
+  "787": {
+    "id": "787",
+    "name": "배터리 팩",
+    "category": "자원",
+    "image": "/images/bundles/787.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B0%B0%ED%84%B0%EB%A6%AC_%ED%8C%A9"
+  },
+  "795": {
+    "id": "795",
+    "name": "공허의 연어",
+    "category": "생선",
+    "image": "/images/bundles/795.png",
+    "method": "낚시",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "마녀의 늪"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%B5%ED%97%88%EC%9D%98_%EC%97%B0%EC%96%B4"
+  },
+  "800": {
+    "id": "800",
+    "name": "블롭피쉬",
+    "category": "생선",
+    "image": "/images/bundles/800.png",
+    "method": "낚시",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "야시장의 잠수함"
+    ],
+    "timeRange": [
+      1730,
+      2600
+    ],
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B8%94%EB%A1%AD%ED%94%BC%EC%89%AC"
+  },
+  "807": {
+    "id": "807",
+    "name": "공룡 마요네즈",
+    "category": "장인 생산품",
+    "image": "/images/bundles/807.png",
+    "method": "가공",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 3,
+      "unit": "hour"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B3%B5%EB%A3%A1_%EB%A7%88%EC%9A%94%EB%84%A4%EC%A6%88"
+  },
+  "812": {
+    "id": "812",
+    "name": "어란",
+    "category": "기타",
+    "image": "/images/bundles/812.png",
+    "method": "양식",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "물고기 연못"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%96%B4%EB%9E%80"
+  },
+  "814": {
+    "id": "814",
+    "name": "오징어 먹물",
+    "category": "기타",
+    "image": "/images/bundles/814.png",
+    "method": "몬스터 드랍",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%98%A4%EC%A7%95%EC%96%B4_%EB%A8%B9%EB%AC%BC"
+  },
+  "881": {
+    "id": "881",
+    "name": "뼛조각",
+    "category": "자원",
+    "image": "/images/bundles/881.png",
+    "method": "몬스터 드랍",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "광산"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%BC%9B%EC%A1%B0%EA%B0%81"
+  },
+  "Broccoli": {
+    "id": "Broccoli",
+    "name": "브로콜리",
+    "category": "채소",
+    "image": "/images/bundles/Broccoli.png",
+    "method": "재배",
+    "seasons": [
+      "fall"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 8,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC"
+  },
+  "Carrot": {
+    "id": "Carrot",
+    "name": "당근",
+    "category": "채소",
+    "image": "/images/bundles/Carrot.png",
+    "method": "재배",
+    "seasons": [
+      "spring"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 3,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%8B%B9%EA%B7%BC"
+  },
+  "Moss": {
+    "id": "Moss",
+    "name": "이끼",
+    "category": "자원",
+    "image": "/images/bundles/Moss.png",
+    "method": "채집",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%9D%B4%EB%81%BC"
+  },
+  "MysteryBox": {
+    "id": "MysteryBox",
+    "name": "미스테리 박스",
+    "category": "기타",
+    "image": "/images/bundles/MysteryBox.png",
+    "method": "무작위 획득",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EB%AF%B8%EC%8A%A4%ED%85%8C%EB%A6%AC_%EB%B0%95%EC%8A%A4"
+  },
+  "Powdermelon": {
+    "id": "Powdermelon",
+    "name": "파우더멜론",
+    "category": "과일",
+    "image": "/images/bundles/Powdermelon.png",
+    "method": "재배",
+    "seasons": [
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 7,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%ED%8C%8C%EC%9A%B0%EB%8D%94%EB%A9%9C%EB%A1%A0"
+  },
+  "PrizeTicket": {
+    "id": "PrizeTicket",
+    "name": "경품 티켓",
+    "category": "기타",
+    "image": "/images/bundles/PrizeTicket.png",
+    "method": "퀘스트",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [],
+    "timeRange": null,
+    "weather": [],
+    "duration": null,
+    "wiki": "https://ko.stardewvalleywiki.com/%EA%B2%BD%ED%92%88_%ED%8B%B0%EC%BC%93"
+  },
+  "SummerSquash": {
+    "id": "SummerSquash",
+    "name": "여름호박",
+    "category": "채소",
+    "image": "/images/bundles/SummerSquash.png",
+    "method": "재배",
+    "seasons": [
+      "summer"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 6,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/%EC%97%AC%EB%A6%84%ED%98%B8%EB%B0%95"
+  },
+  "category:-5": {
+    "id": "category:-5",
+    "name": "달걀 (분류)",
+    "category": "달걀",
+    "image": "/images/bundles/category--5.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/달걀"
+  },
+  "category:-6": {
+    "id": "category:-6",
+    "name": "우유 (분류)",
+    "category": "우유",
+    "image": "/images/bundles/category--6.png",
+    "method": "축산",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall",
+      "winter"
+    ],
+    "locations": [
+      "농장"
+    ],
+    "timeRange": null,
+    "weather": [],
+    "duration": {
+      "value": 1,
+      "unit": "day"
+    },
+    "wiki": "https://ko.stardewvalleywiki.com/우유"
+  }
+}
