@@ -1,0 +1,32 @@
+using StardewCompanion;
+using StardewModdingAPI;
+using StardewValley;
+using StardewValley.Network;
+
+static void Check(bool value, string message) { if (!value) throw new Exception(message); }
+var weather = new LocationWeather { Weather = "Rain", WeatherForTomorrow = "Rain" };
+var world = new NetWorldState { WeatherForTomorrow = "Snow" };
+world.LocationWeather["Default"] = weather;
+Game1.netWorldState.Value = world;
+Game1.Date = new WorldDate { TotalDays = 3 };
+Game1.weatherForTomorrow = "Wind";
+Context.IsWorldReady = true;
+Context.IsMainPlayer = true;
+Game1.Correct = (date, raw) => { Check(date.TotalDays == 4, "내일 날짜 오류"); return raw + ":Sun"; };
+var host = WeatherReader.ReadDefaultWeather(true);
+Check(host == ("Rain", "Wind:Sun"), "호스트 TV 입력 오류");
+Check(Game1.Date.TotalDays == 3 && weather.WeatherForTomorrow == "Rain" && Game1.weatherForTomorrow == "Wind", "원본 데이터 변경");
+Context.IsMainPlayer = false;
+Check(WeatherReader.ReadDefaultWeather(true) == ("Rain", "Snow:Sun"), "게스트 TV 입력 오류");
+world.WeatherForTomorrow = " ";
+Check(WeatherReader.ReadDefaultWeather(true) == ("Rain", null), "미동기화 값 처리 오류");
+Game1.Correct = (_, _) => throw new InvalidOperationException();
+world.WeatherForTomorrow = "Rain";
+Check(WeatherReader.ReadDefaultWeather(true) == ("Rain", null), "보정 실패 시 오늘 날씨 유지 오류");
+weather.Weather = "";
+weather.WeatherForTomorrow = "Rain";
+Check(WeatherReader.ReadDefaultWeather(true) == ("Sun", null), "오늘 맑음 판정 변경");
+weather.WeatherForTomorrow = "";
+Check(WeatherReader.ReadDefaultWeather(true) == (null, null), "오늘 날씨 준비 검사 변경");
+Check(WeatherReader.ReadDefaultWeather(false) == (null, null), "월드 준비 전 값 반환");
+Console.WriteLine("호스트·게스트 입력, 날짜 복사, 미준비·실패 및 오늘 날씨 유지 검사 통과");

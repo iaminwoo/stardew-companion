@@ -12,7 +12,9 @@ internal static class WeatherReader
             !world.LocationWeather.TryGetValue("Default", out var weather) || weather is null)
             return (null, null);
 
-        string? tomorrow = string.IsNullOrWhiteSpace(weather.WeatherForTomorrow) ? null : weather.WeatherForTomorrow;
+        // Keep the original readiness check for today's clear-weather fallback.
+        string? defaultTomorrow = string.IsNullOrWhiteSpace(weather.WeatherForTomorrow) ? null : weather.WeatherForTomorrow;
+        string? tomorrow = ReadTvForecast(world);
         string? today = string.IsNullOrWhiteSpace(weather.Weather) ? null : weather.Weather;
         if (today is not null)
             return (today, tomorrow); // Preserve the game's exact vanilla or custom weather ID.
@@ -25,12 +27,33 @@ internal static class WeatherReader
         bool noWeatherFlags = !weather.IsGreenRain && !weather.IsLightning && !weather.IsRaining && !weather.IsSnowing && !weather.IsDebrisWeather;
         // DayStarted is raised after initialization for both hosts and connecting farmhands.
         // A missing default entry or forecast does not establish a clear day.
-        if (!noWeatherFlags || tomorrow is null)
+        if (!noWeatherFlags || defaultTomorrow is null)
             return (null, tomorrow);
 
         if (Game1.weddingToday) return (Game1.weather_wedding, tomorrow);
         if (Utility.isFestivalDay()) return (Game1.weather_festival, tomorrow);
         return (Game1.weather_sunny, tomorrow);
+    }
+
+    private static string? ReadTvForecast(StardewValley.Network.NetWorldState world)
+    {
+        try
+        {
+            // Match TV.getWeatherForecast: host uses Game1, farmhands use the synced world field.
+            string? raw = Context.IsMainPlayer ? Game1.weatherForTomorrow : world.WeatherForTomorrow;
+            var today = Game1.Date;
+            if (string.IsNullOrWhiteSpace(raw) || today is null) return null;
+            // The TV advances a copy, never the current game date.
+            var date = new WorldDate(today);
+            date.TotalDays++;
+            string? forecast = Game1.getWeatherModificationsForDate(date, raw);
+            return string.IsNullOrWhiteSpace(forecast) ? null : forecast;
+        }
+        catch (Exception)
+        {
+            // Weather data may not have finished loading; today's reading remains independent.
+            return null;
+        }
     }
 
     internal static string? ResolveFlags(bool greenRain, bool lightning, bool rain, bool snow, bool wind)
