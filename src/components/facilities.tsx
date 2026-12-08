@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { facilities, facilityStatus, type FacilityStatus } from "@/data/facilities";
+import { facilities, facilitySchedule, facilityStatus, type FacilityStatus } from "@/data/facilities";
 import type { GameState } from "@/lib/game-state";
 
 const statusClass: Record<FacilityStatus, string> = {
@@ -11,10 +11,11 @@ export default function Facilities({ game }: { game: GameState | null }) {
     <h2 id="facilities-title">마을 시설 안내</h2>
     <div className="facilities-list">{facilities.map((facility) => {
       const status = facilityStatus(facility, game);
+      const schedule = facilitySchedule(facility, game);
       return <a className="facility-row" key={facility.id} href={`https://ko.stardewvalleywiki.com/${encodeURIComponent(facility.wiki)}`} target="_blank" rel="noopener noreferrer">
         <span className="facility-image"><Image className="pixel-icon" src={`/images/facilities/${facility.image}`} alt="" width={72} height={64} style={{ width: 72, height: 64 }} unoptimized /></span>
         <span className="facility-info"><span className="facility-title"><strong>{facility.name}</strong><span className={`facility-status ${statusClass[status]}`}>{status}</span></span>
-          <span className="facility-hours">{facility.hours} · 휴무: {facility.closed}</span><span className="facility-services">{facility.services}</span></span>
+          <span className="facility-hours">{schedule.hours} · 휴무: {schedule.closed}</span><span className="facility-services">{facility.services}</span></span>
       </a>;
     })}</div>
     <p className="facilities-note">기본 영업 일정 기준이며 게임 진행 상황에 따라 달라질 수 있습니다.</p>

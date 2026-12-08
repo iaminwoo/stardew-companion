@@ -42,10 +42,18 @@ export function facilityStatus(facility: Facility, game: GameState | null): Faci
   if (townFestivals[season]?.includes(day)) return "휴무일";
   if (facility.id === "joja" && game.joja_accessible === false) return "휴무일";
   if (weather === "greenrain" && facility.id !== "museum") return "확인 불가";
-  if (facility.id === "pierre" && weekday === 2) return "확인 불가";
+  if (facility.id === "pierre" && weekday === 2) {
+    if (game.community_center_completed == null) return "확인 불가";
+    return game.community_center_completed ? during(time, 900, 1700) : "휴무일";
+  }
   if (facility.id === "blacksmith") {
     if (season === "winter" && day === 16) return "휴무일";
-    if (weekday === 4) return "확인 불가";
+    if (weekday === 4) {
+      if (weather && knownRain.has(weather)) return during(time, 900, 1600);
+      if (game.community_center_completed === false) return during(time, 900, 1600);
+      if (!weather || !knownDry.has(weather) || game.community_center_completed == null) return "확인 불가";
+      return "휴무일";
+    }
   }
   if (facility.id === "carpenter") {
     if (season === "summer" && day === 18) return "휴무일";
@@ -85,4 +93,12 @@ export function facilityStatus(facility: Facility, game: GameState | null): Faci
     return base === "영업 중" ? "확인 불가" : base;
   }
   return during(time, facility.open, facility.close);
+}
+
+export function facilitySchedule(facility: Facility, game: GameState | null): { hours: string; closed: string } {
+  const completed = game?.community_center_completed;
+  if (facility.id === "pierre") return { hours: facility.hours, closed: completed === true ? "없음" : completed === false ? "수요일" : "수요일 (마을회관 복구 후 영업)" };
+  if (facility.id === "blacksmith") return { hours: facility.hours, closed: completed === true ? "금요일 (비가 오면 영업)" : completed === false ? "없음" : "금요일 (마을회관 복구 후, 비가 오면 영업)" };
+  if (facility.id === "joja") return { hours: facility.hours, closed: game?.joja_accessible === false ? "영구 폐점" : game?.joja_accessible === true ? "없음" : "마을회관 완료 행사 후 폐점" };
+  return { hours: facility.hours, closed: facility.closed };
 }

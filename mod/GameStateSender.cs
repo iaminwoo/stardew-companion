@@ -18,6 +18,7 @@ internal sealed record GameSnapshot(
     [property: JsonPropertyName("tomorrow_weather")] string? TomorrowWeather,
     [property: JsonPropertyName("daily_luck")] double? DailyLuck,
     [property: JsonPropertyName("joja_accessible")] bool? JojaAccessible,
+    [property: JsonPropertyName("community_center_completed")] bool? CommunityCenterCompleted,
     [property: JsonPropertyName("online")] bool Online,
     [property: JsonPropertyName("captured_at")] string CapturedAt);
 

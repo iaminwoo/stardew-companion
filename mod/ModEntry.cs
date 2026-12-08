@@ -124,10 +124,11 @@ public sealed class ModEntry : Mod
         bool? jojaAccessible = null;
         try { jojaAccessible = Game1.isLocationAccessible("JojaMart"); }
         catch (Exception) { /* An unsynchronized world must not produce a guessed status. */ }
+        bool? communityCenterCompleted = CommunityCenterReader.Read(host, dayInitialized);
         lastSnapshot = new GameSnapshot(Game1.uniqueIDForThisGame.ToString(CultureInfo.InvariantCulture), host.farmName.Value,
             Game1.year, Game1.currentSeason, Game1.dayOfMonth, Game1.timeOfDay,
             string.IsNullOrWhiteSpace(today) ? null : today, string.IsNullOrWhiteSpace(tomorrow) ? null : tomorrow,
-            double.IsFinite(luck) && luck >= -0.1 && luck <= 0.1 ? luck : null, jojaAccessible, true, "");
+            double.IsFinite(luck) && luck >= -0.1 && luck <= 0.1 ? luck : null, jojaAccessible, communityCenterCompleted, true, "");
         sender?.Enqueue(lastSnapshot);
     }
 

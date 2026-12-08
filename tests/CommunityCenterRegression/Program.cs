@@ -1,0 +1,20 @@
+using StardewCompanion;
+using StardewModdingAPI;
+using StardewValley;
+static void Check(bool value, string message) { if (!value) throw new Exception(message); }
+var host = new Farmer();
+Context.IsWorldReady = true;
+Check(CommunityCenterReader.Read(host, true) == false, "복구 전");
+host.Completed = true;
+Check(CommunityCenterReader.Read(host, true) == true, "여섯 방 복구");
+host.mailReceived.Add("JojaMember");
+Check(CommunityCenterReader.Read(host, true) == false, "조자 경로 혼동");
+host.mailReceived.Add("ccIsComplete");
+Check(CommunityCenterReader.Read(host, true) == true, "실제 복구 플래그");
+Check(CommunityCenterReader.Read(host, false) is null, "초기화 전 상태");
+Check(CommunityCenterReader.Read(null, true) is null, "호스트 미동기화");
+Context.IsWorldReady = false;
+Check(CommunityCenterReader.Read(host, true) is null, "월드 미준비");
+Context.IsWorldReady = true; host.Throw = true; host.mailReceived.Clear();
+Check(CommunityCenterReader.Read(host, true) is null, "조회 오류");
+Console.WriteLine("복구·조자 완료 구분 및 동기화 실패 검사 통과");
