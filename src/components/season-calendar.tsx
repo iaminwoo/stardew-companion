@@ -162,7 +162,8 @@ export default function SeasonCalendar() {
     {tab === "bundles" && <Bundles state={bundleState?.data ?? null} loading={!!game && !bundleState} error={bundleState?.error ?? false} gameSeason={game?.season} />}
     {tab === "facilities" && <Facilities game={game} />}
     <nav className="bottom-nav" aria-label="주 메뉴">{([
-      ["today", "오늘"], ["calendar", "달력"], ["bundles", "꾸러미"], ["facilities", "시설"],
-    ] as const).map(([key, label]) => <button key={key} type="button" className={tab === key ? "active" : ""} aria-current={tab === key ? "page" : undefined} onClick={() => setTab(key)}>{label}</button>)}</nav>
+      ["today", "오늘", "Junimo.gif", 48, 48], ["calendar", "달력", "Calendar.png", 39, 54],
+      ["bundles", "꾸러미", "Golden_Scroll.png", 64, 64], ["facilities", "시설", "Catalogue.png", 48, 96],
+    ] as const).map(([key, label, icon, width, height]) => <button key={key} type="button" className={tab === key ? "active" : ""} aria-current={tab === key ? "page" : undefined} onClick={() => setTab(key)}><span className="bottom-nav-icon"><Image src={`/images/navigation/${icon}`} alt="" width={width} height={height} className="pixel-icon" unoptimized /></span><span>{label}</span></button>)}</nav>
   </main>;
 }

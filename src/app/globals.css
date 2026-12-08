@@ -27,7 +27,7 @@ button { font: inherit; }
   min-height: 100vh;
   max-width: 760px;
   margin: 0 auto;
-  padding: 16px 14px calc(88px + env(safe-area-inset-bottom));
+  padding: 16px 14px calc(108px + env(safe-area-inset-bottom));
   background: #f7efd8;
   background-image: repeating-linear-gradient(90deg, transparent 0 31px, #a67c4710 31px 32px);
 }
@@ -246,7 +246,7 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 .quiet-day p { margin: 0; }
 
 @media (min-width: 640px) {
-  .app-shell { min-height: 100vh; padding: 24px 28px calc(88px + env(safe-area-inset-bottom)); }
+  .app-shell { min-height: 100vh; padding: 24px 28px calc(108px + env(safe-area-inset-bottom)); }
   .hero { min-height: 52px; }
   .hero h1 { font-size: 20px; }
   .broadcast { padding: 12px 16px 14px; }
@@ -286,7 +286,8 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
   left: 50%;
   display: grid;
   width: min(100%, 760px);
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   gap: 5px;
   padding: 7px 10px calc(7px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
@@ -295,7 +296,9 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
   background: #ce8d4f;
   box-shadow: inset 0 2px #f0bb76;
 }
-.bottom-nav button { min-height: 44px; border: 2px solid #86502c; border-radius: 5px; background: #f3d49a; color: #6d4426; box-shadow: inset 0 2px #fff0c8, inset 0 -3px #d8aa6c; font-size: 14px; font-weight: 800; cursor: pointer; }
+.bottom-nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 60px; min-width: 0; border: 2px solid #86502c; border-radius: 5px; background: #f3d49a; color: #6d4426; box-shadow: inset 0 2px #fff0c8, inset 0 -3px #d8aa6c; font-size: 14px; font-weight: 800; line-height: 16px; cursor: pointer; }
+.bottom-nav-icon { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex: 0 0 24px; }
+.bottom-nav-icon img { width: auto; height: auto; max-width: 24px; max-height: 24px; }
 .bottom-nav button.active { border-color: #79411f; background: #d9903d; color: #422713; box-shadow: inset 0 2px #f6c37c, inset 0 -3px #bd702e; }
 
 .bundles-card { padding: 14px; border: 3px solid var(--wood-dark); border-radius: 8px; background: var(--paper); box-shadow: inset 0 0 0 2px #dca45f, 0 3px 0 #cfb98b; }
