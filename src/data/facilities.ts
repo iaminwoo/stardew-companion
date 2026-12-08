@@ -40,6 +40,7 @@ export function facilityStatus(facility: Facility, game: GameState | null): Faci
     return weekday === 4 || weekday === 6 ? during(time, 600, 2000) : "휴무일";
   }
   if (townFestivals[season]?.includes(day)) return "휴무일";
+  if (facility.id === "joja" && game.joja_accessible === false) return "휴무일";
   if (weather === "greenrain" && facility.id !== "museum") return "확인 불가";
   if (facility.id === "pierre" && weekday === 2) return "확인 불가";
   if (facility.id === "blacksmith") {
@@ -74,8 +75,12 @@ export function facilityStatus(facility: Facility, game: GameState | null): Faci
   }
   if (facility.id === "saloon" && season === "fall" && day === 4) return during(time, 1630, 2400);
   if (facility.id === "clinic") return weekday === 5 ? "휴무일" : during(time, 900, weekday === 1 || weekday === 3 ? 1400 : 1200);
-  // Access to these two businesses depends on progression that we don't receive.
-  if (facility.id === "guild" || facility.id === "joja") {
+  if (facility.id === "joja") {
+    const base = during(time, facility.open, facility.close);
+    return game.joja_accessible === true || base !== "영업 중" ? base : "확인 불가";
+  }
+  // Guild access depends on progression that we don't receive.
+  if (facility.id === "guild") {
     const base = during(time, facility.open, facility.close);
     return base === "영업 중" ? "확인 불가" : base;
   }

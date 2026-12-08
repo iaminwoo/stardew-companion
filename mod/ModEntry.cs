@@ -121,10 +121,13 @@ public sealed class ModEntry : Mod
         // A later game event will retry without polling; after the first snapshot, nulls remain explicit.
         if (lastSnapshot is null && (today is null || tomorrow is null)) return;
         double luck = host.team.sharedDailyLuck.Value;
+        bool? jojaAccessible = null;
+        try { jojaAccessible = Game1.isLocationAccessible("JojaMart"); }
+        catch (Exception) { /* An unsynchronized world must not produce a guessed status. */ }
         lastSnapshot = new GameSnapshot(Game1.uniqueIDForThisGame.ToString(CultureInfo.InvariantCulture), host.farmName.Value,
             Game1.year, Game1.currentSeason, Game1.dayOfMonth, Game1.timeOfDay,
             string.IsNullOrWhiteSpace(today) ? null : today, string.IsNullOrWhiteSpace(tomorrow) ? null : tomorrow,
-            double.IsFinite(luck) && luck >= -0.1 && luck <= 0.1 ? luck : null, true, "");
+            double.IsFinite(luck) && luck >= -0.1 && luck <= 0.1 ? luck : null, jojaAccessible, true, "");
         sender?.Enqueue(lastSnapshot);
     }
 
