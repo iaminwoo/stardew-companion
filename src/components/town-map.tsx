@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import MapViewer from "@/components/map-viewer";
 import { townMapAreas, type TownMapArea } from "@/data/town-map";
 
@@ -25,7 +26,7 @@ export default function TownMap() {
     {selected ? <div className="town-map-detail">
       <div className="town-map-detail-header"><button type="button" className="town-map-back" onClick={() => setSelected(null)}>← 전체 지도</button>
       <h2 id="town-map-title">{selected.name}</h2></div>
-      {"image" in selected ? <MapViewer key={selected.id} src={selected.image} name={selected.name} /> : <p>상세 지도를 준비 중입니다.</p>}
+      {"image" in selected ? <MapViewer key={selected.id} src={selected.image} name={selected.name} initialZoom={selected.initialZoom} initialCenter={selected.initialCenter} /> : <p>상세 지도를 준비 중입니다.</p>}
     </div> : <>
       <h2 id="town-map-title">지역 연결 지도</h2>
       <div className="town-map-grid">
@@ -38,9 +39,11 @@ export default function TownMap() {
           const row = Math.floor((area.slot - 1) / 2) + 1;
           const style = { gridColumn: (area.slot - 1) % 2 + 1, gridRow: "rowSpan" in area ? `${row} / span ${area.rowSpan}` : row };
           const connections = area.connections.map((id) => townMapAreas.find((other) => other.id === id)?.name).join(", ");
+          const thumbnail = "thumbnail" in area ? area.thumbnail : null;
+          const content = thumbnail ? <><Image src={thumbnail} alt="" fill sizes="(max-width: 640px) 50vw, 360px" unoptimized /><span className="town-map-node-label">{area.name}</span></> : area.name;
           return area.selectable
-            ? <button key={area.id} type="button" className={`town-map-node${"rowSpan" in area ? " town-map-node-tall" : ""}`} style={style} aria-label={`${area.name}, ${connections} 연결. 상세 지도 보기`} onClick={() => setSelected(area)}>{area.name}</button>
-            : <div key={area.id} className="town-map-node town-map-node-static" style={style} aria-label={`${area.name}, ${connections} 연결`}>{area.name}</div>;
+            ? <button key={area.id} type="button" className={`town-map-node${"rowSpan" in area ? " town-map-node-tall" : ""}${thumbnail ? " town-map-node-image" : ""}`} style={style} aria-label={`${area.name}, ${connections} 연결. 상세 지도 보기`} onClick={() => setSelected(area)}>{content}</button>
+            : <div key={area.id} className={`town-map-node town-map-node-static${thumbnail ? " town-map-node-image" : ""}`} style={style} aria-label={`${area.name}, ${connections} 연결`}>{content}</div>;
         })}
       </div>
     </>}

@@ -430,8 +430,14 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 .town-map-lines line, .town-map-lines path { fill: none; stroke: #a67a4c; stroke-width: 3; vector-effect: non-scaling-stroke; }
 .town-map-node { position: relative; z-index: 1; align-self: center; min-width: 0; min-height: 56px; margin: 0 4px; padding: 4px 2px; border: 2px solid #a37343; border-radius: 5px; background: #f8e2b8; box-shadow: 0 2px 0 #c49a67; color: #50321d; font-size: 13px; font-weight: 700; word-break: keep-all; }
 .town-map-node-tall { align-self: stretch; margin-top: 18px; margin-bottom: 18px; }
+.town-map-node-image { height: 56px; padding: 0; overflow: hidden; }
+.town-map-node-image.town-map-node-tall { height: auto; }
+.town-map-node-image img { object-fit: cover; object-position: center top; image-rendering: pixelated; }
+.town-map-node-label { position: absolute; right: 0; bottom: 0; left: 0; padding: 2px 4px; background: rgba(255, 241, 212, 0.92); color: #50321d; line-height: 1.2; text-align: center; }
 .town-map-node:hover, .town-map-back:hover { background: #f2d197; }
 .town-map-node-static, .town-map-node-static:hover { display: flex; align-items: center; justify-content: center; border-color: #aaa08d; background: #ded9cc; box-shadow: 0 2px 0 #bdb4a4; color: #6c685f; }
+.town-map-node-static.town-map-node-image img { filter: grayscale(100%); }
+.town-map-node-static .town-map-node-label { background: rgba(224, 220, 210, 0.94); color: #6c685f; }
 .town-map-node:focus-visible, .town-map-back:focus-visible { outline: 3px solid #476b32; outline-offset: 2px; }
 .town-map-back { margin-bottom: 14px; padding: 7px 10px; border: 1px solid #a37343; border-radius: 4px; background: #f8e2b8; color: #50321d; font-size: 12px; font-weight: 700; }
 .town-map-with-viewer { padding: 8px; }
