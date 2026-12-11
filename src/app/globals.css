@@ -422,9 +422,32 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 .town-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
 .town-tabs button { flex: 1; min-width: 0; min-height: 42px; border: 2px solid #86502c; border-radius: 5px; background: #f7dfab; color: #50321d; font-weight: 700; }
 .town-tabs button.active { background: #d8944d; box-shadow: inset 0 2px #efbd7d; }
-.town-map-placeholder, .town-relationships { padding: 14px; border: 3px solid var(--wood-dark); border-radius: 8px; background: var(--paper); box-shadow: inset 0 0 0 2px #dca45f, 0 3px 0 #cfb98b; }
-.town-map-placeholder h2, .town-relationships h2 { margin: 0; color: #50321d; font-size: 18px; font-weight: 700; }
-.town-map-placeholder p, .town-hint { margin: 8px 0; color: #785a3e; font-size: 12px; line-height: 1.5; }
+.town-map, .town-relationships { padding: 14px; border: 3px solid var(--wood-dark); border-radius: 8px; background: var(--paper); box-shadow: inset 0 0 0 2px #dca45f, 0 3px 0 #cfb98b; }
+.town-map h2, .town-relationships h2 { margin: 0; color: #50321d; font-size: 18px; font-weight: 700; }
+.town-map-detail p, .town-hint { margin: 8px 0; color: #785a3e; font-size: 12px; line-height: 1.5; }
+.town-map-grid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(5, 92px); margin-top: 10px; }
+.town-map-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.town-map-lines line, .town-map-lines path { fill: none; stroke: #a67a4c; stroke-width: 3; vector-effect: non-scaling-stroke; }
+.town-map-node { position: relative; z-index: 1; align-self: center; min-width: 0; min-height: 56px; margin: 0 4px; padding: 4px 2px; border: 2px solid #a37343; border-radius: 5px; background: #f8e2b8; box-shadow: 0 2px 0 #c49a67; color: #50321d; font-size: 13px; font-weight: 700; word-break: keep-all; }
+.town-map-node-tall { align-self: stretch; margin-top: 18px; margin-bottom: 18px; }
+.town-map-node:hover, .town-map-back:hover { background: #f2d197; }
+.town-map-node-static, .town-map-node-static:hover { display: flex; align-items: center; justify-content: center; border-color: #aaa08d; background: #ded9cc; box-shadow: 0 2px 0 #bdb4a4; color: #6c685f; }
+.town-map-node:focus-visible, .town-map-back:focus-visible { outline: 3px solid #476b32; outline-offset: 2px; }
+.town-map-back { margin-bottom: 14px; padding: 7px 10px; border: 1px solid #a37343; border-radius: 4px; background: #f8e2b8; color: #50321d; font-size: 12px; font-weight: 700; }
+.town-map-with-viewer { padding: 8px; }
+.town-map-detail-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.town-map-detail-header .town-map-back { min-height: 38px; margin: 0; }
+.map-viewer { width: 100%; }
+.map-viewer-frame { overflow: hidden; border: 3px solid var(--wood-dark); border-radius: 8px; background: #e2d4b8; touch-action: none; }
+.map-viewer .map-viewer-window { width: 100%; height: 100%; overflow: hidden; touch-action: none; }
+.map-viewer .map-viewer-content { user-select: none; }
+.map-viewer-content img { display: block; max-width: none; image-rendering: pixelated; user-select: none; -webkit-user-drag: none; }
+.map-viewer-controls { display: flex; justify-content: flex-end; gap: 6px; margin-top: 6px; }
+.map-viewer-controls button { display: grid; place-items: center; min-width: 44px; height: 44px; padding: 4px 10px; border: 2px solid #86502c; border-radius: 5px; background: #f3d49a; color: #50321d; font-size: 13px; font-weight: 700; box-shadow: inset 0 2px #fff0c8, inset 0 -3px #d8aa6c; cursor: pointer; }
+.map-viewer-controls button[aria-label] { width: 44px; padding: 0; font-size: 20px; }
+.map-viewer-controls button:active:not(:disabled) { background: #dfb777; box-shadow: inset 0 2px 0 #bd8950; transform: translateY(1px); }
+.map-viewer-controls button:disabled { border-color: #b5a78e; background: #ddd4c2; color: #968b7a; box-shadow: none; cursor: default; }
+.map-viewer-controls button:focus-visible { outline: 3px solid #476b32; outline-offset: 2px; }
 .town-families { display: grid; gap: 12px; margin-top: 12px; }
 .town-family { min-width: 0; padding: 10px 5px 8px; border: 1px solid #d3ae7c; border-radius: 4px; background: #fff1d4; }
 .town-family h3 { margin: 0 5px 12px; color: #68482f; font-size: 14px; font-weight: 700; }

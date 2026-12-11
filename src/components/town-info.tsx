@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Facilities from "@/components/facilities";
+import TownMap from "@/components/town-map";
 import type { GameState } from "@/lib/game-state";
 import peopleData from "@/data/relationship-people.json";
 import relationshipData from "@/data/relationships.json";
@@ -72,6 +73,6 @@ function RelationshipGraph() {
 export default function TownInfo({ game }: { game: GameState | null }) {
   const [tab, setTab] = useState<"facilities" | "map" | "relations">("facilities");
   return <div className="town-info"><nav className="town-tabs" aria-label="마을 정보 메뉴">{([ ["facilities", "시설"], ["map", "지도"], ["relations", "관계도"] ] as const).map(([key, label]) => <button type="button" key={key} className={tab === key ? "active" : ""} aria-pressed={tab === key} onClick={() => setTab(key)}>{label}</button>)}</nav>
-    {tab === "facilities" ? <Facilities game={game} /> : tab === "map" ? <section className="town-map-placeholder"><h2>지도</h2><p>지도를 준비 중입니다.</p></section> : <RelationshipGraph />}
+    {tab === "facilities" ? <Facilities game={game} /> : tab === "map" ? <TownMap /> : <RelationshipGraph />}
   </div>;
 }
