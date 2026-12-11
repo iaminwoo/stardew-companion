@@ -53,7 +53,7 @@ export default function MapViewer({ src, name, zoom = DEFAULT_ZOOM }: { src: str
       {({ zoomIn, zoomOut, centerView }) => <>
         <div className="map-viewer-frame" style={{ height: viewport.height }}>
           <TransformComponent wrapperClass="map-viewer-window" contentClass="map-viewer-content">
-            <Image src={src} alt={`${name} 지도`} width={image.width} height={image.height} unoptimized draggable={false} style={{ width, height }} />
+            <Image src={src} alt={`${name} 지도`} width={image.width} height={image.height} unoptimized loading="eager" draggable={false} style={{ width, height }} />
           </TransformComponent>
         </div>
         <div className="map-viewer-controls" aria-label="지도 조작">
