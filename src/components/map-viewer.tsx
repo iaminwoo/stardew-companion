@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { TransformComponent, TransformWrapper } from "react-zoom-pan-pinch";
 
-const DEFAULT_ZOOM = { initial: 2, min: 1, max: 4 };
+const DEFAULT_ZOOM = { initial: 2.5, min: 1, max: 5 };
 
 export default function MapViewer({ src, name, zoom = DEFAULT_ZOOM }: { src: string; name: string; zoom?: { initial: number; min: number; max: number } }) {
   const viewportRef = useRef<HTMLDivElement>(null);
@@ -21,7 +21,7 @@ export default function MapViewer({ src, name, zoom = DEFAULT_ZOOM }: { src: str
       if (!active) return;
       const navHeight = document.querySelector(".bottom-nav")?.getBoundingClientRect().height ?? 0;
       const width = Math.round(element.getBoundingClientRect().width) - 6;
-      const height = Math.max(180, Math.floor(window.innerHeight - element.getBoundingClientRect().top - navHeight - 62));
+      const height = Math.max(180, Math.floor((window.innerHeight - element.getBoundingClientRect().top - navHeight - 62) * 0.9));
       setViewport((old) => old?.width === width && old.height === height ? old : { width, height });
     };
     const observer = new ResizeObserver(update);

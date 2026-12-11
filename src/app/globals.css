@@ -437,7 +437,7 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 .town-map-with-viewer { padding: 8px; }
 .town-map-detail-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
 .town-map-detail-header .town-map-back { min-height: 38px; margin: 0; }
-.map-viewer { width: 100%; }
+.map-viewer { width: 90%; margin: 0 auto; }
 .map-viewer-frame { overflow: hidden; border: 3px solid var(--wood-dark); border-radius: 8px; background: #e2d4b8; touch-action: none; }
 .map-viewer .map-viewer-window { width: 100%; height: 100%; overflow: hidden; touch-action: none; }
 .map-viewer .map-viewer-content { user-select: none; }
