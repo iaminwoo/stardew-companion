@@ -417,3 +417,28 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 @media (prefers-reduced-motion: reduce) {
   .bundle-reveal, .bundle-reveal[data-open="true"], .bundle-arrow, .bundle-progress > span { transition: none; }
 }
+
+/* 마을 정보와 주민 관계도 */
+.town-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.town-tabs button { flex: 1; min-width: 0; min-height: 42px; border: 2px solid #86502c; border-radius: 5px; background: #f7dfab; color: #50321d; font-weight: 700; }
+.town-tabs button.active { background: #d8944d; box-shadow: inset 0 2px #efbd7d; }
+.town-map-placeholder, .town-relationships { padding: 14px; border: 3px solid var(--wood-dark); border-radius: 8px; background: var(--paper); box-shadow: inset 0 0 0 2px #dca45f, 0 3px 0 #cfb98b; }
+.town-map-placeholder h2, .town-relationships h2 { margin: 0; color: #50321d; font-size: 18px; font-weight: 700; }
+.town-map-placeholder p, .town-hint { margin: 8px 0; color: #785a3e; font-size: 12px; line-height: 1.5; }
+.town-families { display: grid; gap: 12px; margin-top: 12px; }
+.town-family { min-width: 0; padding: 10px 5px 8px; border: 1px solid #d3ae7c; border-radius: 4px; background: #fff1d4; }
+.town-family h3 { margin: 0 5px 12px; color: #68482f; font-size: 14px; font-weight: 700; }
+.town-family-graph { position: relative; width: 100%; max-width: 360px; margin: 0 auto; }
+.town-family-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.town-line-family, .town-line-romance { fill: none; stroke: #987048; stroke-width: 2; }
+.town-line-romance { stroke: #b36c66; stroke-dasharray: 6 4; }
+.town-line-neutral { fill: none; stroke: #9b8067; stroke-width: 1.5; stroke-dasharray: 3 3; }
+.town-line-label { fill: #6c4a30; font-size: 11px; font-weight: 700; stroke: #fff1d4; stroke-width: 5px; stroke-linejoin: round; paint-order: stroke; }
+.town-line-label.emotional { fill: #a15854; }
+.town-line-label.neutral { fill: #80664e; font-size: 10px; }
+.town-person { position: absolute; display: flex; flex-direction: column; align-items: center; gap: 2px; width: 70px; padding: 3px 2px; transform: translateX(-50%); border: 1px solid #c59b69; border-radius: 4px; background: #fae5be; color: #50321d; text-align: center; }
+.town-person img { width: 52px; height: 52px; object-fit: contain; }
+.town-person strong { max-width: 100%; font-size: 11px; line-height: 1.2; overflow-wrap: anywhere; }
+.town-person > span { color: #856344; font-size: 10px; line-height: 1.2; }
+.town-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.town-tabs button:focus-visible { outline: 3px solid #476b32; outline-offset: 2px; }

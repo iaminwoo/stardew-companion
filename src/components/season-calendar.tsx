@@ -7,7 +7,7 @@ import calendar from "@/data/calendar.json";
 import { mapGameWeather } from "@/data/broadcast";
 import { queenOfSauce } from "@/data/queen-of-sauce";
 import TodayBroadcast from "@/components/today-broadcast";
-import Facilities from "@/components/facilities";
+import TownInfo from "@/components/town-info";
 import Bundles from "@/components/bundles";
 import { useGameState } from "@/components/use-game-state";
 import { useBundleState } from "@/components/use-bundle-state";
@@ -160,10 +160,10 @@ export default function SeasonCalendar() {
     </section>
     </>}
     {tab === "bundles" && <Bundles state={bundleState?.data ?? null} loading={!!game && !bundleState} error={bundleState?.error ?? false} gameSeason={game?.season} />}
-    {tab === "facilities" && <Facilities game={game} />}
+    {tab === "facilities" && <TownInfo game={game} />}
     <nav className="bottom-nav" aria-label="주 메뉴">{([
       ["today", "오늘", "Junimo.gif", 48, 48], ["calendar", "달력", "Calendar.png", 39, 54],
-      ["bundles", "꾸러미", "Golden_Scroll.png", 64, 64], ["facilities", "시설", "Catalogue.png", 48, 96],
+      ["bundles", "꾸러미", "Golden_Scroll.png", 64, 64], ["facilities", "마을정보", "Catalogue.png", 48, 96],
     ] as const).map(([key, label, icon, width, height]) => <button key={key} type="button" className={tab === key ? "active" : ""} aria-current={tab === key ? "page" : undefined} onClick={() => setTab(key)}><span className="bottom-nav-icon"><Image src={`/images/navigation/${icon}`} alt="" width={width} height={height} className="pixel-icon" unoptimized /></span><span>{label}</span></button>)}</nav>
   </main>;
 }

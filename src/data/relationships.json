@@ -1,0 +1,322 @@
+[
+  {
+    "id": "spouse:Pierre:Caroline",
+    "type": "spouse",
+    "from": "Pierre",
+    "to": "Caroline",
+    "directed": false,
+    "description": "피에르와 캐롤라인은 부부입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Caroline"
+    ]
+  },
+  {
+    "id": "parent:Pierre:Abigail",
+    "type": "parent",
+    "from": "Pierre",
+    "to": "Abigail",
+    "directed": true,
+    "description": "피에르는 애비게일의 아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Abigail"
+    ]
+  },
+  {
+    "id": "parent:Caroline:Abigail",
+    "type": "parent",
+    "from": "Caroline",
+    "to": "Abigail",
+    "directed": true,
+    "description": "캐롤라인은 애비게일의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Abigail"
+    ]
+  },
+  {
+    "id": "spouse:Kent:Jodi",
+    "type": "spouse",
+    "from": "Kent",
+    "to": "Jodi",
+    "directed": false,
+    "description": "켄트와 조디는 부부입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Jodi"
+    ]
+  },
+  {
+    "id": "parent:Kent:Sam",
+    "type": "parent",
+    "from": "Kent",
+    "to": "Sam",
+    "directed": true,
+    "description": "켄트는 샘의 아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Sam"
+    ]
+  },
+  {
+    "id": "parent:Kent:Vincent",
+    "type": "parent",
+    "from": "Kent",
+    "to": "Vincent",
+    "directed": true,
+    "description": "켄트는 빈센트의 아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Vincent"
+    ]
+  },
+  {
+    "id": "parent:Jodi:Sam",
+    "type": "parent",
+    "from": "Jodi",
+    "to": "Sam",
+    "directed": true,
+    "description": "조디는 샘의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Sam"
+    ]
+  },
+  {
+    "id": "parent:Jodi:Vincent",
+    "type": "parent",
+    "from": "Jodi",
+    "to": "Vincent",
+    "directed": true,
+    "description": "조디는 빈센트의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Vincent"
+    ]
+  },
+  {
+    "id": "sibling:Sam:Vincent",
+    "type": "sibling",
+    "from": "Sam",
+    "to": "Vincent",
+    "directed": false,
+    "description": "샘과 빈센트는 형제입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Vincent"
+    ]
+  },
+  {
+    "id": "spouse:Robin:Demetrius",
+    "type": "spouse",
+    "from": "Robin",
+    "to": "Demetrius",
+    "directed": false,
+    "description": "로빈과 드미트리우스는 부부입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Robin"
+    ]
+  },
+  {
+    "id": "parent:Robin:Sebastian",
+    "type": "parent",
+    "from": "Robin",
+    "to": "Sebastian",
+    "directed": true,
+    "description": "로빈은 세바스찬의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Sebastian"
+    ]
+  },
+  {
+    "id": "parent:Robin:Maru",
+    "type": "parent",
+    "from": "Robin",
+    "to": "Maru",
+    "directed": true,
+    "description": "로빈은 마루의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Maru"
+    ]
+  },
+  {
+    "id": "parent:Demetrius:Maru",
+    "type": "parent",
+    "from": "Demetrius",
+    "to": "Maru",
+    "directed": true,
+    "description": "드미트리우스는 마루의 아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Maru"
+    ]
+  },
+  {
+    "id": "kin:Demetrius:Sebastian",
+    "type": "kin",
+    "from": "Demetrius",
+    "to": "Sebastian",
+    "directed": true,
+    "description": "드미트리우스는 세바스찬의 새아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Sebastian"
+    ]
+  },
+  {
+    "id": "sibling:Sebastian:Maru",
+    "type": "sibling",
+    "from": "Sebastian",
+    "to": "Maru",
+    "directed": false,
+    "description": "세바스찬과 마루는 어머니가 같은 남매입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Sebastian"
+    ]
+  },
+  {
+    "id": "spouse:George:Evelyn",
+    "type": "spouse",
+    "from": "George",
+    "to": "Evelyn",
+    "directed": false,
+    "description": "조지와 에블린은 부부입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Evelyn"
+    ]
+  },
+  {
+    "id": "parent:George:Clara",
+    "type": "parent",
+    "from": "George",
+    "to": "Clara",
+    "directed": true,
+    "description": "조지는 클라라의 아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Clara_Mullner"
+    ]
+  },
+  {
+    "id": "parent:Evelyn:Clara",
+    "type": "parent",
+    "from": "Evelyn",
+    "to": "Clara",
+    "directed": true,
+    "description": "에블린은 클라라의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Clara_Mullner"
+    ]
+  },
+  {
+    "id": "parent:Clara:Alex",
+    "type": "parent",
+    "from": "Clara",
+    "to": "Alex",
+    "directed": true,
+    "description": "클라라는 알렉스의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Clara_Mullner"
+    ]
+  },
+  {
+    "id": "parent:AlexFather:Alex",
+    "type": "parent",
+    "from": "AlexFather",
+    "to": "Alex",
+    "directed": true,
+    "description": "이름이 밝혀지지 않은 알렉스의 아버지입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Alex"
+    ]
+  },
+  {
+    "id": "sibling:Haley:Emily",
+    "type": "sibling",
+    "from": "Haley",
+    "to": "Emily",
+    "directed": false,
+    "description": "헤일리와 에밀리는 자매입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Haley"
+    ]
+  },
+  {
+    "id": "parent:Pam:Penny",
+    "type": "parent",
+    "from": "Pam",
+    "to": "Penny",
+    "directed": true,
+    "description": "팸은 페니의 어머니입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Penny"
+    ]
+  },
+  {
+    "id": "kin:Marnie:Shane",
+    "type": "kin",
+    "from": "Marnie",
+    "to": "Shane",
+    "directed": true,
+    "description": "마니는 셰인의 고모 또는 이모입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Shane"
+    ]
+  },
+  {
+    "id": "kin:Marnie:Jas",
+    "type": "kin",
+    "from": "Marnie",
+    "to": "Jas",
+    "directed": true,
+    "description": "재스는 마니를 고모 또는 이모라고 부릅니다. 혈연이나 법적 관계는 단정하지 않습니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Jas"
+    ]
+  },
+  {
+    "id": "kin:Shane:Jas",
+    "type": "kin",
+    "from": "Shane",
+    "to": "Jas",
+    "directed": true,
+    "description": "셰인은 재스의 대부입니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Jas"
+    ]
+  },
+  {
+    "id": "parent:JasParents:Jas",
+    "type": "parent",
+    "from": "JasParents",
+    "to": "Jas",
+    "directed": true,
+    "description": "재스의 부모 두 사람은 사망했으며 이름은 알려지지 않았습니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Jas"
+    ]
+  },
+  {
+    "id": "romance:Lewis:Marnie",
+    "type": "romance",
+    "from": "Lewis",
+    "to": "Marnie",
+    "directed": false,
+    "description": "두 사람의 6하트 이벤트에서 연애 관계가 확인됩니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Marnie"
+    ]
+  },
+  {
+    "id": "crush:Clint:Emily",
+    "type": "crush",
+    "from": "Clint",
+    "to": "Emily",
+    "directed": true,
+    "description": "클린트의 편지와 대사에서 에밀리를 향한 일방적인 호감이 확인됩니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Clint"
+    ]
+  },
+  {
+    "id": "romance:Wizard:Witch",
+    "type": "romance",
+    "from": "Wizard",
+    "to": "Witch",
+    "directed": false,
+    "description": "마법사와 마녀는 과거 부부였으나 헤어졌습니다.",
+    "sources": [
+      "https://stardewvalleywiki.com/Wizard",
+      "https://stardewvalleywiki.com/Quests"
+    ]
+  }
+]

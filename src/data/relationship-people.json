@@ -1,0 +1,230 @@
+[
+  {
+    "id": "Kent",
+    "name": "켄트",
+    "portrait": "/images/portraits/Kent.png",
+    "status": null
+  },
+  {
+    "id": "Lewis",
+    "name": "루이스",
+    "portrait": "/images/portraits/Lewis.png",
+    "status": null
+  },
+  {
+    "id": "Vincent",
+    "name": "빈센트",
+    "portrait": "/images/portraits/Vincent.png",
+    "status": null
+  },
+  {
+    "id": "Haley",
+    "name": "헤일리",
+    "portrait": "/images/portraits/Haley.png",
+    "status": null
+  },
+  {
+    "id": "Pam",
+    "name": "팸",
+    "portrait": "/images/portraits/Pam.png",
+    "status": null
+  },
+  {
+    "id": "Shane",
+    "name": "셰인",
+    "portrait": "/images/portraits/Shane.png",
+    "status": null
+  },
+  {
+    "id": "Pierre",
+    "name": "피에르",
+    "portrait": "/images/portraits/Pierre.png",
+    "status": null
+  },
+  {
+    "id": "Emily",
+    "name": "에밀리",
+    "portrait": "/images/portraits/Emily.png",
+    "status": null
+  },
+  {
+    "id": "Jas",
+    "name": "재스",
+    "portrait": "/images/portraits/Jas.png",
+    "status": null
+  },
+  {
+    "id": "Gus",
+    "name": "거스",
+    "portrait": "/images/portraits/Gus.png",
+    "status": null
+  },
+  {
+    "id": "Maru",
+    "name": "마루",
+    "portrait": "/images/portraits/Maru.png",
+    "status": null
+  },
+  {
+    "id": "Alex",
+    "name": "알렉스",
+    "portrait": "/images/portraits/Alex.png",
+    "status": null
+  },
+  {
+    "id": "Sam",
+    "name": "샘",
+    "portrait": "/images/portraits/Sam.png",
+    "status": null
+  },
+  {
+    "id": "Demetrius",
+    "name": "드미트리우스",
+    "portrait": "/images/portraits/Demetrius.png",
+    "status": null
+  },
+  {
+    "id": "Dwarf",
+    "name": "드워프",
+    "portrait": "/images/portraits/Dwarf.png",
+    "status": null
+  },
+  {
+    "id": "Willy",
+    "name": "윌리",
+    "portrait": "/images/portraits/Willy.png",
+    "status": null
+  },
+  {
+    "id": "Leo",
+    "name": "레오",
+    "portrait": "/images/portraits/Leo.png",
+    "status": null
+  },
+  {
+    "id": "Penny",
+    "name": "페니",
+    "portrait": "/images/portraits/Penny.png",
+    "status": null
+  },
+  {
+    "id": "Elliott",
+    "name": "엘리엇",
+    "portrait": "/images/portraits/Elliott.png",
+    "status": null
+  },
+  {
+    "id": "Jodi",
+    "name": "조디",
+    "portrait": "/images/portraits/Jodi.png",
+    "status": null
+  },
+  {
+    "id": "Abigail",
+    "name": "애비게일",
+    "portrait": "/images/portraits/Abigail.png",
+    "status": null
+  },
+  {
+    "id": "Sandy",
+    "name": "샌디",
+    "portrait": "/images/portraits/Sandy.png",
+    "status": null
+  },
+  {
+    "id": "Marnie",
+    "name": "마니",
+    "portrait": "/images/portraits/Marnie.png",
+    "status": null
+  },
+  {
+    "id": "Robin",
+    "name": "로빈",
+    "portrait": "/images/portraits/Robin.png",
+    "status": null
+  },
+  {
+    "id": "George",
+    "name": "조지",
+    "portrait": "/images/portraits/George.png",
+    "status": null
+  },
+  {
+    "id": "Krobus",
+    "name": "크로버스",
+    "portrait": "/images/portraits/Krobus.png",
+    "status": null
+  },
+  {
+    "id": "Linus",
+    "name": "라이너스",
+    "portrait": "/images/portraits/Linus.png",
+    "status": null
+  },
+  {
+    "id": "Caroline",
+    "name": "캐롤라인",
+    "portrait": "/images/portraits/Caroline.png",
+    "status": null
+  },
+  {
+    "id": "Sebastian",
+    "name": "세바스찬",
+    "portrait": "/images/portraits/Sebastian.png",
+    "status": null
+  },
+  {
+    "id": "Harvey",
+    "name": "하비",
+    "portrait": "/images/portraits/Harvey.png",
+    "status": null
+  },
+  {
+    "id": "Wizard",
+    "name": "마법사",
+    "portrait": "/images/portraits/Wizard.png",
+    "status": null
+  },
+  {
+    "id": "Evelyn",
+    "name": "에블린",
+    "portrait": "/images/portraits/Evelyn.png",
+    "status": null
+  },
+  {
+    "id": "Leah",
+    "name": "레아",
+    "portrait": "/images/portraits/Leah.png",
+    "status": null
+  },
+  {
+    "id": "Clint",
+    "name": "클린트",
+    "portrait": "/images/portraits/Clint.png",
+    "status": null
+  },
+  {
+    "id": "Clara",
+    "name": "클라라",
+    "portrait": "/images/portraits/Alexs_Mum.png",
+    "status": "사망"
+  },
+  {
+    "id": "AlexFather",
+    "name": "이름 미상",
+    "portrait": null,
+    "status": "행방 불명"
+  },
+  {
+    "id": "JasParents",
+    "name": "재스의 부모",
+    "portrait": null,
+    "status": "사망 · 이름 미상"
+  },
+  {
+    "id": "Witch",
+    "name": "마녀",
+    "portrait": null,
+    "status": null
+  }
+]
