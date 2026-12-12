@@ -1,22 +1,22 @@
 import type { GameState } from "@/lib/game-state";
 
 type FacilityId = "pierre" | "blacksmith" | "carpenter" | "ranch" | "fish" | "saloon" | "museum" | "clinic" | "guild" | "joja" | "cart";
-type Facility = { id: FacilityId; name: string; image: string; wiki: string; hours: string; closed: string; services: string; open: number; close: number };
+type Facility = { id: FacilityId; name: string; image: string; wiki: string; location: string; hours: string; closed: string; services: string; open: number; close: number };
 export type FacilityStatus = "영업 중" | "영업 전" | "영업 종료" | "휴무일" | "확인 불가";
 
 // Operating hours describe the counter or service, rather than building access.
 export const facilities: Facility[] = [
-  { id: "pierre", name: "피에르네 잡화점", image: "Pierres_shop.png", wiki: "피에르네_잡화점", hours: "09:00–17:00", closed: "수요일", services: "씨앗 · 비료 · 식재료 · 가방", open: 900, close: 1700 },
-  { id: "blacksmith", name: "대장간", image: "Blacksmith.png", wiki: "대장간", hours: "09:00–16:00", closed: "없음", services: "광석 · 도구 강화 · 정동석 가공", open: 900, close: 1600 },
-  { id: "carpenter", name: "목공 작업실", image: "Carpenter's_Shop.png", wiki: "목공_작업실", hours: "09:00–17:00 · 금요일 16:00까지", closed: "화요일 (비가 오면 영업)", services: "목재 · 가구 · 건물 건설 · 집 확장", open: 900, close: 1700 },
-  { id: "ranch", name: "마니의 목장", image: "Ranch.png", wiki: "마니의_목장", hours: "09:00–16:00", closed: "월·화요일 (비가 오면 영업)", services: "가축 · 건초 · 동물 용품", open: 900, close: 1600 },
-  { id: "fish", name: "생선 가게", image: "Fish_Shop.png", wiki: "생선_가게", hours: "09:00–17:00", closed: "토요일 (비가 오면 영업)", services: "낚싯대 · 미끼 · 낚시 도구", open: 900, close: 1700 },
-  { id: "saloon", name: "스타드롭 주점", image: "Saloon.png", wiki: "스타드롭_주점", hours: "12:00–24:00", closed: "없음", services: "음식 · 음료 · 요리법", open: 1200, close: 2400 },
-  { id: "museum", name: "박물관", image: "Museum.png", wiki: "박물관", hours: "08:00–18:00", closed: "없음", services: "유물 · 광물 기증 · 도서관", open: 800, close: 1800 },
-  { id: "clinic", name: "하비의 병원", image: "Medical_Clinic.png", wiki: "하비의_병원", hours: "판매 09:00–12:00 · 화·목 14:00까지", closed: "토요일 판매 휴무", services: "회복 아이템 · 진료", open: 900, close: 1200 },
-  { id: "guild", name: "모험가의 길드", image: "Adventurer's_Guild.gif", wiki: "모험가의_길드", hours: "14:00–다음 날 02:00", closed: "없음", services: "무기 · 장비 · 모험가 보상", open: 1400, close: 2600 },
-  { id: "joja", name: "조자마트", image: "Jojamart.png", wiki: "조자마트", hours: "09:00–23:00", closed: "없음", services: "씨앗 · 식재료 · 생활용품", open: 900, close: 2300 },
-  { id: "cart", name: "여행 카트", image: "Traveling_Cart.png", wiki: "여행_카트", hours: "금·일 06:00–20:00 · 사막 축제 12:00–02:00 · 야시장 17:00–02:00", closed: "월~목·토요일 (행사 기간 제외)", services: "작물 · 씨앗 · 가구 · 각종 물품", open: 600, close: 2000 },
+  { id: "pierre", name: "피에르네 잡화점", image: "Pierres_shop.png", wiki: "피에르네_잡화점", location: "마을 중앙", hours: "09:00–17:00", closed: "수요일", services: "씨앗 · 비료 · 식재료 · 가방", open: 900, close: 1700 },
+  { id: "blacksmith", name: "대장간", image: "Blacksmith.png", wiki: "대장간", location: "마을 동쪽", hours: "09:00–16:00", closed: "없음", services: "광석 · 도구 강화 · 정동석 가공", open: 900, close: 1600 },
+  { id: "carpenter", name: "목공 작업실", image: "Carpenter's_Shop.png", wiki: "목공_작업실", location: "산 남서쪽", hours: "09:00–17:00 · 금요일 16:00까지", closed: "화요일 (비가 오면 영업)", services: "목재 · 가구 · 건물 건설 · 집 확장", open: 900, close: 1700 },
+  { id: "ranch", name: "마니의 목장", image: "Ranch.png", wiki: "마니의_목장", location: "숲 북동쪽", hours: "09:00–16:00", closed: "월·화요일 (비가 오면 영업)", services: "가축 · 건초 · 동물 용품", open: 900, close: 1600 },
+  { id: "fish", name: "생선 가게", image: "Fish_Shop.png", wiki: "생선_가게", location: "바다 남쪽", hours: "09:00–17:00", closed: "토요일 (비가 오면 영업)", services: "낚싯대 · 미끼 · 낚시 도구", open: 900, close: 1700 },
+  { id: "museum", name: "박물관", image: "Museum.png", wiki: "박물관", location: "마을 동쪽", hours: "08:00–18:00", closed: "없음", services: "유물 · 광물 기증 · 도서관", open: 800, close: 1800 },
+  { id: "guild", name: "모험가의 길드", image: "Adventurer's_Guild.gif", wiki: "모험가의_길드", location: "산 북동쪽", hours: "14:00–다음 날 02:00", closed: "없음", services: "무기 · 장비 · 모험가 보상", open: 1400, close: 2600 },
+  { id: "saloon", name: "스타드롭 주점", image: "Saloon.png", wiki: "스타드롭_주점", location: "마을 중앙", hours: "12:00–24:00", closed: "없음", services: "음식 · 음료 · 요리법", open: 1200, close: 2400 },
+  { id: "clinic", name: "하비의 병원", image: "Medical_Clinic.png", wiki: "하비의_병원", location: "마을 중앙", hours: "판매 09:00–12:00 · 화·목 14:00까지", closed: "토요일 판매 휴무", services: "회복 아이템 · 진료", open: 900, close: 1200 },
+  { id: "joja", name: "조자마트", image: "Jojamart.png", wiki: "조자마트", location: "마을 동쪽", hours: "09:00–23:00", closed: "없음", services: "씨앗 · 식재료 · 생활용품", open: 900, close: 2300 },
+  { id: "cart", name: "여행 카트", image: "Traveling_Cart.png", wiki: "여행_카트", location: "숲 북서쪽", hours: "금·일 06:00–20:00 · 사막 축제 12:00–02:00 · 야시장 17:00–02:00", closed: "월~목·토요일 (행사 기간 제외)", services: "작물 · 씨앗 · 가구 · 각종 물품", open: 600, close: 2000 },
 ];
 
 // Festivals which lock ordinary town buildings for the entire day.
