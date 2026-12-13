@@ -8,6 +8,7 @@ import { mapGameWeather } from "@/data/broadcast";
 import { queenOfSauce } from "@/data/queen-of-sauce";
 import TodayBroadcast from "@/components/today-broadcast";
 import TownInfo from "@/components/town-info";
+import FarmPicker from "@/components/farm-picker";
 import Bundles from "@/components/bundles";
 import { useGameState } from "@/components/use-game-state";
 import { useBundleState } from "@/components/use-bundle-state";
@@ -99,7 +100,7 @@ function periodsFor(season: Season): Period[] {
 export default function SeasonCalendar() {
   const [tab, setTab] = useState<"today" | "calendar" | "bundles" | "facilities">("today");
   const [selection, setSelection] = useState<{ season: Season; day: number }>({ season: "spring", day: 13 });
-  const { state: game } = useGameState();
+  const { state: game, farms, selectedFarmId, selectFarm } = useGameState();
   const bundleState = useBundleState(game?.farm_id);
   const gameFarmId = game?.farm_id, gameSeason = game?.season, gameDay = game?.day;
   const previousGameDay = useRef<{ farmId: string; season: Season; day: number } | null>(null);
@@ -128,7 +129,7 @@ export default function SeasonCalendar() {
   const selectedEvents = detailedEvents(season, selectedDay, game);
   const periods = periodsFor(season);
   return <main className={`app-shell season-${data.color}`}>
-    <header className="hero"><div className="brand-mark"><Image className="pixel-icon" src="/images/ui/farmhouse.png" alt="" width={26} height={26} style={{ width: 26, height: 26 }} unoptimized /></div><h1>{game ? `${game.farm_name}${game.farm_name.trimEnd().endsWith("농장") ? "" : " 농장"}` : "농장 달력"}</h1>{game && <span className="hero-date">{game.year}년차 {calendar[game.season].label} {game.day}일 · {String(Math.floor(game.game_time / 100)).padStart(2, "0")}:{String(game.game_time % 100).padStart(2, "0")}</span>}</header>
+    <header className="hero"><div className="brand-mark"><Image className="pixel-icon" src="/images/ui/farmhouse.png" alt="" width={26} height={26} style={{ width: 26, height: 26 }} unoptimized /></div><h1>{game ? `${game.farm_name}${game.farm_name.trimEnd().endsWith("농장") ? "" : " 농장"}` : "농장 달력"}</h1><FarmPicker farms={farms} selectedFarmId={selectedFarmId} onSelect={selectFarm} />{game && <span className="hero-date">{game.year}년차 {calendar[game.season].label} {game.day}일 · {String(Math.floor(game.game_time / 100)).padStart(2, "0")}:{String(game.game_time % 100).padStart(2, "0")}</span>}</header>
     {tab === "today" && <>
     <TodayBroadcast state={game} data={{ todayWeather: mapGameWeather(game?.today_weather, game?.season ?? ""), tomorrowWeather: mapGameWeather(game?.tomorrow_weather, game && game.day === 28 ? seasons[(seasons.indexOf(game.season) + 1) % 4] : game?.season ?? ""), dailyLuck: game?.daily_luck ?? null }} />
     <section className="schedule-card" aria-live="polite"><div className="schedule-top"><div><h2>오늘의 일정</h2>{game && <p className="schedule-hint">일정을 누르면 위키 페이지로 이동해요.</p>}</div></div>
