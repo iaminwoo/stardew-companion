@@ -23,16 +23,23 @@ export default function MapViewer({ src, name, initialZoom, initialCenter }: { s
   useEffect(() => {
     const element = viewportRef.current;
     if (!element) return;
+    const column = element.closest<HTMLElement>(".dashboard-column");
     let active = true;
     const update = () => {
       if (!active) return;
+      const bounds = element.getBoundingClientRect();
+      if (bounds.width <= 6) return;
+      const width = Math.round(bounds.width) - 6;
+      const dashboard = window.matchMedia("(min-width: 1024px)").matches;
       const navHeight = document.querySelector(".bottom-nav")?.getBoundingClientRect().height ?? 0;
-      const width = Math.round(element.getBoundingClientRect().width) - 6;
-      const height = Math.max(180, Math.floor((window.innerHeight - element.getBoundingClientRect().top - navHeight - 62) * 0.9));
+      const height = dashboard && column
+        ? Math.max(180, Math.floor(column.clientHeight * 0.6))
+        : Math.max(180, Math.floor((window.innerHeight - bounds.top - navHeight - 62) * 0.9));
       setViewport((old) => old?.width === width && old.height === height ? old : { width, height });
     };
     const observer = new ResizeObserver(update);
     observer.observe(element);
+    if (column) observer.observe(column);
     window.addEventListener("resize", update);
     window.visualViewport?.addEventListener("resize", update);
     queueMicrotask(update);

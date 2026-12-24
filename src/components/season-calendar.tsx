@@ -130,13 +130,14 @@ export default function SeasonCalendar() {
   const periods = periodsFor(season);
   return <main className={`app-shell season-${data.color}`}>
     <header className="hero"><div className="brand-mark"><Image className="pixel-icon" src="/images/ui/farmhouse.png" alt="" width={26} height={26} style={{ width: 26, height: 26 }} unoptimized /></div><h1>{game ? `${game.farm_name}${game.farm_name.trimEnd().endsWith("농장") ? "" : " 농장"}` : "농장 달력"}</h1><FarmPicker farms={farms} selectedFarmId={selectedFarmId} onSelect={selectFarm} />{game && <span className="hero-date">{game.year}년차 {calendar[game.season].label} {game.day}일 · {String(Math.floor(game.game_time / 100)).padStart(2, "0")}:{String(game.game_time % 100).padStart(2, "0")}</span>}</header>
-    {tab === "today" && <>
+    <div className="dashboard-layout"><div className="dashboard-column dashboard-primary">
+    <div className={`dashboard-panel${tab === "today" ? " is-active" : ""}`}>
     <TodayBroadcast state={game} data={{ todayWeather: mapGameWeather(game?.today_weather, game?.season ?? ""), tomorrowWeather: mapGameWeather(game?.tomorrow_weather, game && game.day === 28 ? seasons[(seasons.indexOf(game.season) + 1) % 4] : game?.season ?? ""), dailyLuck: game?.daily_luck ?? null }} />
     <section className="schedule-card" aria-live="polite"><div className="schedule-top"><div><h2>오늘의 일정</h2>{game && <p className="schedule-hint">일정을 누르면 위키 페이지로 이동해요.</p>}</div></div>
       {game ? <EventList events={detailedEvents(game.season, game.day, game)} /> : <div className="quiet-day"><p>게임 데이터 없음</p></div>}
     </section>
-    </>}
-    {tab === "calendar" && <>
+    </div>
+    <div className={`dashboard-panel${tab === "calendar" ? " is-active" : ""}`}>
     <section className="season-tabs" aria-label="계절 선택">{seasons.map((key) => <button key={key} className={key === season ? "active" : ""} onClick={() => setSelection({ season: key, day: selectedDay })}>{calendar[key].label}</button>)}</section>
     <section className="calendar-card" aria-label={`${data.label} 달력`}>
       <div className="weekday-row">{weekdays.map((day, index) => <span className="weekday" key={day}><span className="weekday-icons">{weeklyEvents.filter(({ weekdays }) => weekdays.includes(index)).map(({ event }) => <span key={event.label} title={event.label}><EventIcon event={event} size={20} /></span>)}</span>{day}</span>)}</div>
@@ -159,9 +160,9 @@ export default function SeasonCalendar() {
     <section className="schedule-card" aria-live="polite"><div className="schedule-top"><div><h2>{data.label} {selectedDay}일 <span>· {weekdays[(selectedDay - 1) % 7]}요일</span></h2><p className="schedule-hint">일정을 누르면 위키 페이지로 이동해요.</p></div><button className="today-button" type="button" disabled={!game} onClick={() => { if (game) setSelection({ season: game.season, day: game.day }); }}>오늘로 이동</button></div>
       <EventList events={selectedEvents} />
     </section>
-    </>}
-    {tab === "bundles" && <Bundles state={bundleState?.data ?? null} loading={!!game && !bundleState} error={bundleState?.error ?? false} gameSeason={game?.season} />}
-    {tab === "facilities" && <TownInfo game={game} />}
+    </div></div>
+    <div className="dashboard-column"><div className={`dashboard-panel${tab === "bundles" ? " is-active" : ""}`}><Bundles state={bundleState?.data ?? null} loading={!!game && !bundleState} error={bundleState?.error ?? false} gameSeason={game?.season} /></div></div>
+    <div className="dashboard-column"><div className={`dashboard-panel${tab === "facilities" ? " is-active" : ""}`}><TownInfo game={game} /></div></div></div>
     <nav className="bottom-nav" aria-label="주 메뉴">{([
       ["today", "오늘", "Junimo.gif", 48, 48], ["calendar", "달력", "Calendar.png", 39, 54],
       ["bundles", "꾸러미", "Golden_Scroll.png", 64, 64], ["facilities", "마을정보", "Catalogue.png", 48, 96],

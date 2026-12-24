@@ -31,6 +31,9 @@ button { font: inherit; }
   background: #f7efd8;
   background-image: repeating-linear-gradient(90deg, transparent 0 31px, #a67c4710 31px 32px);
 }
+.dashboard-column { display: contents; }
+.dashboard-panel { display: none; }
+.dashboard-panel.is-active { display: block; }
 
 /* A compact wooden sign anchors the existing page heading. */
 .hero {
@@ -321,6 +324,15 @@ button:focus-visible, .event-row:focus-visible { outline: 3px solid #476b32; out
 .bottom-nav-icon { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex: 0 0 24px; }
 .bottom-nav-icon img { width: auto; height: auto; max-width: 24px; max-height: 24px; }
 .bottom-nav button.active { border-color: #79411f; background: #d9903d; color: #422713; box-shadow: inset 0 2px #f6c37c, inset 0 -3px #bd702e; }
+
+@media (min-width: 1024px) {
+  .app-shell { display: flex; flex-direction: column; width: 100%; max-width: 1920px; height: 100dvh; min-height: 0; overflow: hidden; padding: 24px 28px; }
+  .dashboard-layout { display: grid; flex: 1; min-height: 0; grid-template-columns: minmax(320px, 1.15fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .dashboard-column { display: block; min-width: 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 3px 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .dashboard-column::-webkit-scrollbar { display: none; }
+  .dashboard-panel, .dashboard-panel.is-active { display: block; }
+  .bottom-nav { display: none; }
+}
 
 .bundles-card { padding: 14px; border: 3px solid var(--wood-dark); border-radius: 8px; background: var(--paper); box-shadow: inset 0 0 0 2px #dca45f, 0 3px 0 #cfb98b; }
 .bundles-card h2 { margin: 0; color: #50321d; font-size: 19px; font-weight: 700; }
